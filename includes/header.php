@@ -1,0 +1,78 @@
+<?php
+$currentPage = basename($_SERVER['PHP_SELF']);
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nourish with Simar | Dietitian &amp; Wellness Consultant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="index.php" class="brand-logo" aria-label="Nourish with Simar Home">
+                <img src="images/logoo.jpeg" alt="Nourish with Simar Logo" class="logo-img">
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.php" class="nav-link <?php echo ($currentPage === 'index.php') ? 'active' : ''; ?>">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="servicesMenu">
+                            Services
+                            <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu" id="servicesMenu">
+                            <li><a href="#weight-management" class="dropdown-link">Weight Management</a></li>
+                            <li><a href="#pcos-hormonal" class="dropdown-link">PCOS &amp; Hormonal Health</a></li>
+                            <li><a href="#diabetes-nutrition" class="dropdown-link">Diabetes Nutrition</a></li>
+                            <li><a href="#thyroid-support" class="dropdown-link">Thyroid Support</a></li>
+                            <li><a href="#gut-health" class="dropdown-link">Gut Health</a></li>
+                            <li><a href="#womens-wellness" class="dropdown-link">Women's Wellness</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#plans" class="nav-link">Plans &amp; Packages</a>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="resourcesMenu">
+                            Resources
+                            <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
+                        </button>
+                        <ul class="dropdown-menu" id="resourcesMenu">
+                            <li><a href="#blog" class="dropdown-link">Nutrition Blog</a></li>
+                            <li><a href="#recipes" class="dropdown-link">Healthy Recipes</a></li>
+                            <li><a href="#faqs" class="dropdown-link">FAQs</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#book-consultation" class="btn-consultation">
+                    <i class="fa-regular fa-calendar-check btn-icon" aria-hidden="true"></i>
+                    <span>Book Consultation</span>
+                </a>
+
+                <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mainNav">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
