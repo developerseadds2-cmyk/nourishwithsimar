@@ -1115,46 +1115,60 @@ body {
 }
 
 @media (max-width: 860px) {
+    .hero-leaf {
+        display: none;
+    }
+
     .mobile-menu-toggle {
         display: inline-flex;
+        position: relative;
+        z-index: 1002;
     }
 
     .main-nav {
         position: fixed;
-        top: 84px;
-        left: 0;
+        top: 0;
         right: 0;
+        bottom: 0;
+        width: min(320px, 85vw);
+        height: 100vh;
         background-color: var(--bg-cream);
-        border-bottom: 1px solid var(--border-light);
-        padding: 20px 24px 28px;
-        box-shadow: var(--shadow-md);
-        opacity: 0;
+        border-left: 1px solid var(--border-light);
+        padding: 96px 24px 32px;
+        box-shadow: -8px 0 30px rgba(36, 66, 47, 0.14);
+        overflow-y: auto;
+        z-index: 1001;
+        transform: translateX(100%);
         visibility: hidden;
-        transform: translateY(-10px);
-        transition: opacity var(--transition), transform var(--transition), visibility var(--transition);
+        transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.3s ease;
     }
 
     .main-nav.open {
-        opacity: 1;
+        transform: translateX(0);
         visibility: visible;
-        transform: translateY(0);
     }
 
     .nav-list {
         flex-direction: column;
         align-items: flex-start;
         width: 100%;
-        gap: 8px;
+        gap: 6px;
     }
 
     .nav-item {
         width: 100%;
+        border-bottom: 1px solid rgba(228, 225, 218, 0.6);
+    }
+
+    .nav-item:last-child {
+        border-bottom: none;
     }
 
     .nav-link {
         width: 100%;
         justify-content: space-between;
-        padding: 10px 0;
+        padding: 12px 0;
+        font-size: 1rem;
     }
 
     .dropdown-menu {
@@ -1165,21 +1179,12 @@ body {
         box-shadow: none;
         border: none;
         background-color: transparent;
-        padding: 0 0 8px 14px;
+        padding: 0 0 10px 14px;
         display: none;
     }
 
     .nav-item.open .dropdown-menu {
         display: block;
-    }
-
-    .trust-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .trust-item {
-        justify-content: flex-start;
     }
 
     .hero-grid {
@@ -1189,13 +1194,48 @@ body {
         padding-right: 24px;
     }
 
+    .hero-content {
+        padding: 20px 0 8px;
+    }
+
+    .hero-title {
+        font-size: clamp(1.85rem, 6vw, 2.3rem);
+        margin-bottom: 12px;
+    }
+
+    .hero-description {
+        font-size: 0.95rem;
+        margin-bottom: 18px;
+    }
+
+    .hero-cta-group {
+        margin-bottom: 20px;
+    }
+
     .hero-features {
         grid-template-columns: repeat(2, 1fr);
-        gap: 18px 0;
+        gap: 10px 0;
+        padding: 12px 8px;
     }
 
     .hero-feature-item:nth-child(3) {
         border-left: none;
+    }
+
+    .hero-visual {
+        justify-content: center;
+    }
+
+    .hero-portrait-img {
+        margin-right: 0;
+        max-height: 290px;
+        object-fit: cover;
+        object-position: center top;
+        border-radius: 16px;
+    }
+
+    .hero-title-accent {
+        white-space: normal;
     }
 
     .focus-grid {
@@ -1210,9 +1250,29 @@ body {
         grid-template-columns: 1fr;
     }
 
+    .about-stats-card {
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .stat-row {
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .cta-banner {
+        padding: 28px 24px;
+        text-align: center;
+    }
+
     .cta-banner-text {
         border-left: none;
         padding-left: 0;
+    }
+
+    .btn-white-pill {
+        justify-content: center;
     }
 
     .steps-grid {
@@ -1220,32 +1280,42 @@ body {
     }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 520px) {
     .btn-consultation span {
         display: none;
     }
 
     .btn-consultation {
-        padding: 10px;
+        padding: 10px 12px;
     }
 
     .logo-img {
-        height: 50px;
-    }
-
-    .hero-visual {
-        justify-content: center;
-    }
-
-    .hero-portrait-img {
-        margin-right: 0;
-    }
-
-    .hero-title-accent {
-        white-space: normal;
+        height: 54px;
     }
 
     .focus-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-stats-card {
+        flex-direction: column;
+    }
+
+    .program-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .testimonial-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .stars {
+        justify-content: center;
     }
 }
