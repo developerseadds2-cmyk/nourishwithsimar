@@ -11,7 +11,7 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=<?php echo filemtime(__DIR__ . '/../assets/css/style.css'); ?>">
 </head>
 <body>
     <header class="site-header" id="siteHeader">
@@ -26,44 +26,44 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                         <a href="index.php" class="nav-link <?php echo ($currentPage === 'index.php') ? 'active' : ''; ?>">Home</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#about" class="nav-link">About</a>
+                        <a href="about.php" class="nav-link <?php echo ($currentPage === 'about.php') ? 'active' : ''; ?>">About</a>
                     </li>
                     <li class="nav-item has-dropdown">
-                        <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="servicesMenu">
+                        <button type="button" class="nav-link dropdown-toggle <?php echo ($currentPage === 'services.php') ? 'active' : ''; ?>" aria-expanded="false" aria-controls="servicesMenu">
                             Services
                             <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
                         </button>
                         <ul class="dropdown-menu" id="servicesMenu">
-                            <li><a href="#weight-management" class="dropdown-link">Weight Management</a></li>
-                            <li><a href="#pcos-hormonal" class="dropdown-link">PCOS &amp; Hormonal Health</a></li>
-                            <li><a href="#diabetes-nutrition" class="dropdown-link">Diabetes Nutrition</a></li>
-                            <li><a href="#thyroid-support" class="dropdown-link">Thyroid Support</a></li>
-                            <li><a href="#gut-health" class="dropdown-link">Gut Health</a></li>
-                            <li><a href="#womens-wellness" class="dropdown-link">Women's Wellness</a></li>
+                            <li><a href="services.php#weight-management" class="dropdown-link">Weight Management</a></li>
+                            <li><a href="services.php#pcos-hormonal" class="dropdown-link">PCOS &amp; Hormonal Health</a></li>
+                            <li><a href="services.php#diabetes-nutrition" class="dropdown-link">Diabetes Nutrition</a></li>
+                            <li><a href="services.php#thyroid-support" class="dropdown-link">Thyroid Support</a></li>
+                            <li><a href="services.php#gut-health" class="dropdown-link">Gut Health</a></li>
+                            <li><a href="services.php#womens-wellness" class="dropdown-link">Women's Wellness</a></li>
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a href="#plans" class="nav-link">Plans &amp; Packages</a>
+                        <a href="plans.php" class="nav-link <?php echo ($currentPage === 'plans.php') ? 'active' : ''; ?>">Plans &amp; Packages</a>
                     </li>
                     <li class="nav-item has-dropdown">
-                        <button type="button" class="nav-link dropdown-toggle" aria-expanded="false" aria-controls="resourcesMenu">
+                        <button type="button" class="nav-link dropdown-toggle <?php echo ($currentPage === 'resources.php') ? 'active' : ''; ?>" aria-expanded="false" aria-controls="resourcesMenu">
                             Resources
                             <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
                         </button>
                         <ul class="dropdown-menu" id="resourcesMenu">
-                            <li><a href="#blog" class="dropdown-link">Nutrition Blog</a></li>
-                            <li><a href="#recipes" class="dropdown-link">Healthy Recipes</a></li>
-                            <li><a href="#faqs" class="dropdown-link">FAQs</a></li>
+                            <li><a href="resources.php#blog" class="dropdown-link">Nutrition Blog</a></li>
+                            <li><a href="resources.php#recipes" class="dropdown-link">Healthy Recipes</a></li>
+                            <li><a href="resources.php#faqs" class="dropdown-link">FAQs</a></li>
                         </ul>
                     </li>
                     <li class="nav-item">
-                        <a href="#contact" class="nav-link">Contact</a>
+                        <a href="contact.php" class="nav-link <?php echo ($currentPage === 'contact.php') ? 'active' : ''; ?>">Contact</a>
                     </li>
                 </ul>
             </nav>
 
             <div class="header-actions">
-                <a href="#book-consultation" class="btn-consultation">
+                <a href="contact.php" class="btn-consultation">
                     <i class="fa-regular fa-calendar-check btn-icon" aria-hidden="true"></i>
                     <span>Book Consultation</span>
                 </a>

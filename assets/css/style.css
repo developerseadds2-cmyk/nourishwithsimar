@@ -1101,6 +1101,148 @@ body {
 }
 
 /* =========================================
+   Inner Pages (About, Services, Plans, Resources, Contact)
+========================================= */
+.page-hero {
+    background-color: var(--bg-sage-soft);
+    padding: 56px 0 48px;
+    text-align: center;
+}
+
+.page-hero-lead {
+    max-width: 620px;
+    margin: 0 auto;
+    color: var(--text-muted);
+    font-size: 1.02rem;
+}
+
+.inner-section {
+    padding: 64px 0;
+}
+
+.services-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.service-detail-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 18px;
+    padding: 28px 24px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.service-detail-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    color: var(--green-deep);
+}
+
+.service-detail-card p {
+    font-size: 0.92rem;
+    color: var(--text-muted);
+}
+
+.contact-page-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-info-box h2 {
+    font-family: var(--font-serif);
+    font-size: 1.65rem;
+    color: var(--green-deep);
+    margin-bottom: 10px;
+}
+
+.contact-info-box > p {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.contact-detail-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 0.95rem;
+}
+
+.contact-detail-list i {
+    width: 24px;
+    color: var(--green-deep);
+}
+
+.contact-form-card {
+    background-color: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    background-color: var(--bg-cream);
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 11px 14px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--green-deep);
+}
+
+.form-submit-btn {
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+    width: 100%;
+}
+
+@media (max-width: 860px) {
+    .services-detail-grid,
+    .contact-page-grid,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
    Responsive Breakpoints
 ========================================= */
 @media (max-width: 1024px) {
@@ -1281,6 +1423,27 @@ body {
 }
 
 @media (max-width: 520px) {
+    .hero-title {
+        font-size: clamp(1.35rem, 5.6vw, 1.8rem);
+    }
+
+    .hero-title-accent {
+        white-space: nowrap;
+    }
+
+    .heading-line {
+        display: none;
+    }
+
+    .section-title-inline {
+        font-size: clamp(1.2rem, 5vw, 1.5rem);
+        white-space: nowrap;
+    }
+
+    .section-title {
+        font-size: clamp(1.35rem, 5.4vw, 1.75rem);
+    }
+
     .btn-consultation span {
         display: none;
     }

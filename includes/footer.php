@@ -12,13 +12,13 @@
                 <div class="footer-links-grid">
                     <ul>
                         <li><a href="index.php">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#services">Services</a></li>
+                        <li><a href="about.php">About</a></li>
+                        <li><a href="services.php">Services</a></li>
                     </ul>
                     <ul>
-                        <li><a href="#plans">Programs</a></li>
-                        <li><a href="#how-it-works">Resources</a></li>
-                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="plans.php">Programs</a></li>
+                        <li><a href="resources.php">Resources</a></li>
+                        <li><a href="contact.php">Contact</a></li>
                     </ul>
                 </div>
             </div>
@@ -43,6 +43,6 @@
         </div>
     </footer>
 
-    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/main.js?v=<?php echo filemtime(__DIR__ . '/../assets/js/main.js'); ?>" defer></script>
 </body>
 </html>
