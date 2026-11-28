@@ -18,6 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileToggle.addEventListener('click', () => {
             const isOpen = mainNav.classList.toggle('open');
             mobileToggle.classList.toggle('active', isOpen);
+            document.body.classList.toggle('menu-open', isOpen);
             mobileToggle.setAttribute('aria-expanded', String(isOpen));
         });
     }
@@ -57,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (mainNav && mainNav.classList.contains('open')) {
                 mainNav.classList.remove('open');
                 mobileToggle.classList.remove('active');
+                document.body.classList.remove('menu-open');
                 mobileToggle.setAttribute('aria-expanded', 'false');
             }
         }
@@ -74,6 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (mainNav && mainNav.classList.contains('open')) {
                 mainNav.classList.remove('open');
                 mobileToggle.classList.remove('active');
+                document.body.classList.remove('menu-open');
                 mobileToggle.setAttribute('aria-expanded', 'false');
             }
         }

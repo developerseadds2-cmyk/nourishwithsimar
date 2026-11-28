@@ -21,6 +21,9 @@ $currentPage = basename($_SERVER['PHP_SELF']);
             </a>
 
             <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+                <div class="mobile-drawer-header">
+                    <img src="images/logoo.jpeg" alt="Nourish with Simar Logo" class="drawer-logo-img">
+                </div>
                 <ul class="nav-list">
                     <li class="nav-item">
                         <a href="index.php" class="nav-link <?php echo ($currentPage === 'index.php') ? 'active' : ''; ?>">Home</a>
