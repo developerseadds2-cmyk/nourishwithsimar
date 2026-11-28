@@ -30,7 +30,7 @@
                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Home-cooked meal plans tailored to your preferences</li>
                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Weekly 1-on-1 check-ins for steady, sustainable progress</li>
                 </ul>
-                <a href="contact.php" class="btn-primary-pill">
+                <a href="contact" class="btn-primary-pill">
                     <i class="fa-regular fa-calendar-check cta-icon" aria-hidden="true"></i>
                     <span>Book a Discovery Call</span>
                 </a>

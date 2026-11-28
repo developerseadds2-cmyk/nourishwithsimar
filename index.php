@@ -22,6 +22,14 @@
                     Evidence-based, personalized nutrition guidance for lasting health, better energy and overall well-being.
                 </p>
 
+                <div class="hero-visual-mobile">
+                    <img
+                        src="images/Warm%20Nutritionist%20Desk%20Portrait.png"
+                        alt="Dietitian Simar - Nutrition & Wellness Consultant"
+                        class="hero-portrait-img"
+                    >
+                </div>
+
                 <div class="hero-cta-group">
                     <a href="#book-consultation" class="btn-primary-pill">
                         <i class="fa-regular fa-calendar-check cta-icon" aria-hidden="true"></i>
@@ -60,11 +68,14 @@
 
             <!-- Right Visual -->
             <div class="hero-visual">
-                <img
-                    src="images/Wellness%20Dietitian%20at%20a%20Bright%20Desk.png"
-                    alt="Dietitian Simar - Nutrition & Wellness Consultant"
-                    class="hero-portrait-img"
-                >
+                <picture>
+                    <source media="(max-width: 860px)" srcset="images/Warm%20Nutritionist%20Desk%20Portrait.png">
+                    <img
+                        src="images/Wellness%20Dietitian%20at%20a%20Bright%20Desk.png"
+                        alt="Dietitian Simar - Nutrition & Wellness Consultant"
+                        class="hero-portrait-img"
+                    >
+                </picture>
             </div>
         </div>
     </section>

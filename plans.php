@@ -19,7 +19,7 @@
                     <div class="program-body">
                         <h3>1-Month<br>Kickstart</h3>
                         <p>Build healthy habits, get 2 custom meal plans, and weekly check-ins.</p>
-                        <a href="contact.php" class="program-arrow-btn" aria-label="Book 1-Month Kickstart">
+                        <a href="contact" class="program-arrow-btn" aria-label="Book 1-Month Kickstart">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -31,7 +31,7 @@
                     <div class="program-body">
                         <h3>3-Month<br>Transformation</h3>
                         <p>Reset your nutrition, restore hormonal balance, and boost energy.</p>
-                        <a href="contact.php" class="program-arrow-btn" aria-label="Book 3-Month Transformation">
+                        <a href="contact" class="program-arrow-btn" aria-label="Book 3-Month Transformation">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -42,7 +42,7 @@
                     <div class="program-body">
                         <h3>6-Month<br>Holistic Care</h3>
                         <p>Long-term support for sustainable, lasting lifestyle transformation.</p>
-                        <a href="contact.php" class="program-arrow-btn" aria-label="Book 6-Month Holistic Care">
+                        <a href="contact" class="program-arrow-btn" aria-label="Book 6-Month Holistic Care">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>

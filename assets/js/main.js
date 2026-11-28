@@ -1,4 +1,16 @@
 document.addEventListener('DOMContentLoaded', () => {
+    const pageLoader = document.getElementById('pageLoader');
+    const hideLoader = () => {
+        if (pageLoader && !pageLoader.classList.contains('loaded')) {
+            pageLoader.classList.add('loaded');
+        }
+    };
+
+    window.addEventListener('load', () => {
+        setTimeout(hideLoader, 250);
+    });
+    setTimeout(hideLoader, 2500);
+
     const header = document.getElementById('siteHeader');
     const mobileToggle = document.getElementById('mobileMenuToggle');
     const mainNav = document.getElementById('mainNav');
@@ -131,5 +143,57 @@ document.addEventListener('DOMContentLoaded', () => {
         revealElements.forEach((el) => observer.observe(el));
     } else {
         revealElements.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Contact Form AJAX Submit + Loader (No Page Refresh)
+    const contactForm = document.querySelector('.contact-form-card');
+    if (contactForm) {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            if (!contactForm.checkValidity()) {
+                contactForm.reportValidity();
+                return;
+            }
+
+            const submitBtn = contactForm.querySelector('.form-submit-btn');
+            const alertContainer = document.getElementById('formAlertContainer');
+            const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i><span>Sending...</span>';
+            }
+
+            try {
+                const response = await fetch('contact', {
+                    method: 'POST',
+                    headers: { 'X-Requested-With': 'XMLHttpRequest' },
+                    body: new FormData(contactForm),
+                });
+                const data = await response.json();
+
+                if (alertContainer) {
+                    if (data.success) {
+                        alertContainer.innerHTML = `<div class="form-alert form-alert-success" role="status"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>${data.message}</span></div>`;
+                        contactForm.reset();
+                    } else {
+                        const listItems = (data.errors || ['Something went wrong. Please try again.'])
+                            .map((err) => `<li>${err}</li>`)
+                            .join('');
+                        alertContainer.innerHTML = `<div class="form-alert form-alert-error" role="alert"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i><ul>${listItems}</ul></div>`;
+                    }
+                }
+            } catch (err) {
+                if (alertContainer) {
+                    alertContainer.innerHTML = '<div class="form-alert form-alert-error" role="alert"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i><span>Network error. Please try again.</span></div>';
+                }
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnHtml;
+                }
+            }
+        });
     }
 });

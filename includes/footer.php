@@ -1,7 +1,7 @@
     <footer class="site-footer" id="contact">
         <div class="container footer-main">
             <div class="footer-brand">
-                <a href="index.php" class="footer-logo-link" aria-label="Nourish with Simar Home">
+                <a href="./" class="footer-logo-link" aria-label="Nourish with Simar Home">
                     <img src="images/logoo.jpeg" alt="Nourish with Simar Logo" class="footer-logo-img">
                 </a>
                 <p class="footer-tagline">DIETITIAN &amp; WELLNESS CONSULTANT</p>
@@ -11,14 +11,14 @@
                 <h4>Quick Links</h4>
                 <div class="footer-links-grid">
                     <ul>
-                        <li><a href="index.php">Home</a></li>
-                        <li><a href="about.php">About</a></li>
-                        <li><a href="services.php">Services</a></li>
+                        <li><a href="./">Home</a></li>
+                        <li><a href="about">About</a></li>
+                        <li><a href="services">Services</a></li>
                     </ul>
                     <ul>
-                        <li><a href="plans.php">Programs</a></li>
-                        <li><a href="resources.php">Resources</a></li>
-                        <li><a href="contact.php">Contact</a></li>
+                        <li><a href="plans">Programs</a></li>
+                        <li><a href="resources">Resources</a></li>
+                        <li><a href="contact">Contact</a></li>
                     </ul>
                 </div>
             </div>

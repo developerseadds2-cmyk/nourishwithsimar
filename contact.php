@@ -1,4 +1,97 @@
-<?php include 'includes/header.php'; ?>
+<?php
+require_once __DIR__ . '/includes/mailer.php';
+
+$errors = [];
+$successMessage = '';
+$formData = [
+    'name' => '',
+    'phone' => '',
+    'email' => '',
+    'goal' => '',
+    'message' => '',
+];
+
+$allowedGoals = [
+    'weight' => 'Weight Management',
+    'pcos' => 'PCOS & Hormonal Health',
+    'diabetes' => 'Diabetes Nutrition',
+    'thyroid' => 'Thyroid Support',
+    'gut' => 'Gut Health',
+    'womens' => "Women's Wellness",
+    'general' => 'General Wellness',
+];
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $formData['name'] = trim($_POST['name'] ?? '');
+    $formData['phone'] = trim($_POST['phone'] ?? '');
+    $formData['email'] = trim($_POST['email'] ?? '');
+    $formData['goal'] = trim($_POST['goal'] ?? '');
+    $formData['message'] = trim($_POST['message'] ?? '');
+
+    if ($formData['name'] === '' || strlen($formData['name']) < 2) {
+        $errors[] = 'Please enter your full name (at least 2 characters).';
+    }
+
+    $digitsOnly = preg_replace('/\D+/', '', $formData['phone']);
+    if ($formData['phone'] === '' || strlen($digitsOnly) < 7 || strlen($digitsOnly) > 15) {
+        $errors[] = 'Please enter a valid phone or WhatsApp number.';
+    }
+
+    if (!filter_var($formData['email'], FILTER_VALIDATE_EMAIL)) {
+        $errors[] = 'Please enter a valid email address.';
+    }
+
+    if (!array_key_exists($formData['goal'], $allowedGoals)) {
+        $errors[] = 'Please select a primary health goal.';
+    }
+
+    if (empty($errors)) {
+        $goalLabel = $allowedGoals[$formData['goal']];
+        $safeName = htmlspecialchars($formData['name'], ENT_QUOTES, 'UTF-8');
+        $safePhone = htmlspecialchars($formData['phone'], ENT_QUOTES, 'UTF-8');
+        $safeEmail = htmlspecialchars($formData['email'], ENT_QUOTES, 'UTF-8');
+        $safeMsg = nl2br(htmlspecialchars($formData['message'] !== '' ? $formData['message'] : 'No additional message provided.', ENT_QUOTES, 'UTF-8'));
+
+        $emailBody = "
+            <div style='font-family: Arial, sans-serif; max-width: 600px; color: #253028;'>
+                <h2 style='color: #24422F;'>New Consultation Request - Nourish with Simar</h2>
+                <p><strong>Name:</strong> {$safeName}</p>
+                <p><strong>Phone / WhatsApp:</strong> {$safePhone}</p>
+                <p><strong>Email:</strong> {$safeEmail}</p>
+                <p><strong>Primary Health Goal:</strong> {$goalLabel}</p>
+                <p><strong>Message:</strong><br>{$safeMsg}</p>
+            </div>
+        ";
+
+        $result = sendSmtpMail(
+            'komal@punjabit.co.in',
+            "New Consultation Request from {$formData['name']}",
+            $emailBody,
+            $formData['email'],
+            $formData['name']
+        );
+
+        if ($result['success']) {
+            $successMessage = 'Thank you! Your consultation request has been sent successfully. We will contact you shortly.';
+            $formData = ['name' => '', 'phone' => '', 'email' => '', 'goal' => '', 'message' => ''];
+        } else {
+            $errors[] = 'Unable to send your request right now. Please try again or reach out via email/phone.';
+        }
+    }
+
+    if (!empty($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest') {
+        header('Content-Type: application/json');
+        echo json_encode([
+            'success' => empty($errors),
+            'message' => $successMessage,
+            'errors' => $errors,
+        ]);
+        exit;
+    }
+}
+
+include 'includes/header.php';
+?>
 
 <main class="site-main">
     <section class="page-hero">
@@ -17,44 +110,62 @@
                 <h2>Consultation Details</h2>
                 <p>Available for 1-on-1 online video &amp; phone consultations across India and internationally.</p>
                 <div class="contact-detail-list">
-                    <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@nourishwithsimar.com</p>
+                    <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> komal@punjabit.co.in</p>
                     <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 98765 43210</p>
                     <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Mon – Sat: 10:00 AM – 7:00 PM IST</p>
                     <p><i class="fa-solid fa-globe" aria-hidden="true"></i> Online Consultations (Worldwide)</p>
                 </div>
             </div>
 
-            <form class="contact-form-card" action="contact.php" method="post">
+            <form class="contact-form-card" action="contact" method="post" novalidate>
+                <div id="formAlertContainer">
+                <?php if ($successMessage !== ''): ?>
+                    <div class="form-alert form-alert-success" role="status">
+                        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                        <span><?php echo htmlspecialchars($successMessage, ENT_QUOTES, 'UTF-8'); ?></span>
+                    </div>
+                <?php endif; ?>
+
+                <?php if (!empty($errors)): ?>
+                    <div class="form-alert form-alert-error" role="alert">
+                        <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
+                        <ul>
+                            <?php foreach ($errors as $error): ?>
+                                <li><?php echo htmlspecialchars($error, ENT_QUOTES, 'UTF-8'); ?></li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </div>
+                <?php endif; ?>
+                </div>
+
                 <div class="form-row">
                     <div class="form-group">
                         <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        <input type="text" id="name" name="name" placeholder="Enter your name" minlength="2" value="<?php echo htmlspecialchars($formData['name'], ENT_QUOTES, 'UTF-8'); ?>" required>
                     </div>
                     <div class="form-group">
                         <label for="phone">Phone / WhatsApp</label>
-                        <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" pattern="[\d\s\+\-\(\)]{7,20}" value="<?php echo htmlspecialchars($formData['phone'], ENT_QUOTES, 'UTF-8'); ?>" required>
                     </div>
                 </div>
                 <div class="form-group">
                     <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" value="<?php echo htmlspecialchars($formData['email'], ENT_QUOTES, 'UTF-8'); ?>" required>
                 </div>
                 <div class="form-group">
                     <label for="goal">Primary Health Goal</label>
                     <select id="goal" name="goal" required>
                         <option value="">Select a focus area</option>
-                        <option value="weight">Weight Management</option>
-                        <option value="pcos">PCOS &amp; Hormonal Health</option>
-                        <option value="diabetes">Diabetes Nutrition</option>
-                        <option value="thyroid">Thyroid Support</option>
-                        <option value="gut">Gut Health</option>
-                        <option value="womens">Women's Wellness</option>
-                        <option value="general">General Wellness</option>
+                        <?php foreach ($allowedGoals as $key => $label): ?>
+                            <option value="<?php echo $key; ?>" <?php echo ($formData['goal'] === $key) ? 'selected' : ''; ?>>
+                                <?php echo htmlspecialchars($label, ENT_QUOTES, 'UTF-8'); ?>
+                            </option>
+                        <?php endforeach; ?>
                     </select>
                 </div>
                 <div class="form-group">
                     <label for="message">Message (Optional)</label>
-                    <textarea id="message" name="message" rows="3" placeholder="Share your health goals or preferred time slot..."></textarea>
+                    <textarea id="message" name="message" rows="3" placeholder="Share your health goals or preferred time slot..."><?php echo htmlspecialchars($formData['message'], ENT_QUOTES, 'UTF-8'); ?></textarea>
                 </div>
                 <button type="submit" class="btn-primary-pill form-submit-btn">
                     <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
