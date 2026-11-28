@@ -31,7 +31,7 @@
                 </div>
 
                 <div class="hero-cta-group">
-                    <a href="#book-consultation" class="btn-primary-pill">
+                    <a href="contact" class="btn-primary-pill">
                         <i class="fa-regular fa-calendar-check cta-icon" aria-hidden="true"></i>
                         <span>Book Your Consultation</span>
                         <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
@@ -90,37 +90,37 @@
             </div>
 
             <div class="focus-grid">
-                <a href="#weight-management" class="focus-card focus-tint-1">
+                <a href="services#weight-management" class="focus-card focus-tint-1">
                     <div class="focus-icon"><i class="fa-solid fa-weight-scale" aria-hidden="true"></i></div>
                     <span class="focus-label">Weight<br>Management</span>
                 </a>
 
-                <a href="#pcos-hormonal" class="focus-card focus-tint-2">
+                <a href="services#pcos-hormonal" class="focus-card focus-tint-2">
                     <div class="focus-icon"><i class="fa-solid fa-venus" aria-hidden="true"></i></div>
                     <span class="focus-label">PCOS &amp;<br>Hormonal Health</span>
                 </a>
 
-                <a href="#diabetes-nutrition" class="focus-card focus-tint-3">
+                <a href="services#diabetes-nutrition" class="focus-card focus-tint-3">
                     <div class="focus-icon"><i class="fa-solid fa-droplet" aria-hidden="true"></i></div>
                     <span class="focus-label">Diabetes<br>Nutrition</span>
                 </a>
 
-                <a href="#thyroid-support" class="focus-card focus-tint-4">
+                <a href="services#thyroid-support" class="focus-card focus-tint-4">
                     <div class="focus-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
                     <span class="focus-label">Thyroid<br>Support</span>
                 </a>
 
-                <a href="#gut-health" class="focus-card focus-tint-3">
+                <a href="services#gut-health" class="focus-card focus-tint-3">
                     <div class="focus-icon"><i class="fa-solid fa-bacterium" aria-hidden="true"></i></div>
                     <span class="focus-label">Gut<br>Health</span>
                 </a>
 
-                <a href="#womens-wellness" class="focus-card focus-tint-2">
+                <a href="services#womens-wellness" class="focus-card focus-tint-2">
                     <div class="focus-icon"><i class="fa-solid fa-spa" aria-hidden="true"></i></div>
                     <span class="focus-label">Women's<br>Wellness</span>
                 </a>
 
-                <a href="#general-wellness" class="focus-card focus-tint-1">
+                <a href="services" class="focus-card focus-tint-1">
                     <div class="focus-icon"><i class="fa-solid fa-apple-whole" aria-hidden="true"></i></div>
                     <span class="focus-label">General<br>Wellness</span>
                 </a>
@@ -148,7 +148,7 @@
                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Personalized plans for your unique goals</li>
                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Long-term, lifestyle-focused results</li>
                 </ul>
-                <a href="#book-consultation" class="btn-primary-pill">
+                <a href="about" class="btn-primary-pill">
                     <span>Know More About Me</span>
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
@@ -231,7 +231,7 @@
                     <div class="program-body">
                         <h3>1-Month<br>Kickstart</h3>
                         <p>Build healthy habits and feel the difference.</p>
-                        <a href="#book-consultation" class="program-arrow-btn" aria-label="Explore 1-Month Kickstart">
+                        <a href="plans" class="program-arrow-btn" aria-label="Explore 1-Month Kickstart">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -243,7 +243,7 @@
                     <div class="program-body">
                         <h3>3-Month<br>Transformation</h3>
                         <p>Reset your nutrition, restore balance and boost energy.</p>
-                        <a href="#book-consultation" class="program-arrow-btn" aria-label="Explore 3-Month Transformation">
+                        <a href="plans" class="program-arrow-btn" aria-label="Explore 3-Month Transformation">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -254,7 +254,7 @@
                     <div class="program-body">
                         <h3>6-Month<br>Holistic Care</h3>
                         <p>Long-term support for sustainable, lasting results.</p>
-                        <a href="#book-consultation" class="program-arrow-btn" aria-label="Explore 6-Month Holistic Care">
+                        <a href="plans" class="program-arrow-btn" aria-label="Explore 6-Month Holistic Care">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -328,7 +328,7 @@
                 <p class="cta-banner-text">
                     Let's create a personalized nutrition plan that fits your life, goals and health needs.
                 </p>
-                <a href="#contact" class="btn-white-pill">
+                <a href="contact" class="btn-white-pill">
                     <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
                     <span>Book a Consultation</span>
                     <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
