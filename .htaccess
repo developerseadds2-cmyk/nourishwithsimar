@@ -1,4 +1,5 @@
 RewriteEngine On
+ErrorDocument 404 /404.php
 
 # Redirect /index.php to /nourishwithsimar/
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.php[\s?] [NC]
