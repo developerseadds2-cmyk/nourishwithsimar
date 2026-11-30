@@ -113,11 +113,12 @@ body {
     z-index: 1000;
     background-color: var(--bg-cream);
     border-bottom: 1px solid rgba(228, 225, 218, 0.7);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
     transition: box-shadow var(--transition);
 }
 
 .site-header.scrolled {
-    box-shadow: var(--shadow-sm);
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
 }
 
 .header-inner {
@@ -1062,7 +1063,7 @@ body {
 }
 
 .footer-logo-img {
-    height: 68px;
+    height: 110px;
     width: auto;
     display: block;
     border-radius: 10px;
