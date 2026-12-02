@@ -40,17 +40,17 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                         <a href="about" class="nav-link <?php echo ($currentPage === 'about.php') ? 'active' : ''; ?>">About</a>
                     </li>
                     <li class="nav-item has-dropdown">
-                        <button type="button" class="nav-link dropdown-toggle <?php echo ($currentPage === 'services.php' || $currentPage === 'weight-management.php') ? 'active' : ''; ?>" aria-expanded="false" aria-controls="servicesMenu">
+                        <button type="button" class="nav-link dropdown-toggle <?php echo (in_array($currentPage, ['services.php', 'weight-management.php', 'pcos-hormonal.php', 'diabetes-nutrition.php', 'thyroid-support.php', 'gut-health.php', 'womens-wellness.php'], true)) ? 'active' : ''; ?>" aria-expanded="false" aria-controls="servicesMenu">
                             Services
                             <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
                         </button>
                         <ul class="dropdown-menu" id="servicesMenu">
                             <li><a href="weight-management" class="dropdown-link">Weight Management</a></li>
-                            <li><a href="services#pcos-hormonal" class="dropdown-link">PCOS &amp; Hormonal Health</a></li>
-                            <li><a href="services#diabetes-nutrition" class="dropdown-link">Diabetes Nutrition</a></li>
-                            <li><a href="services#thyroid-support" class="dropdown-link">Thyroid Support</a></li>
-                            <li><a href="services#gut-health" class="dropdown-link">Gut Health</a></li>
-                            <li><a href="services#womens-wellness" class="dropdown-link">Women's Wellness</a></li>
+                            <li><a href="pcos-hormonal" class="dropdown-link">PCOS &amp; Hormonal Health</a></li>
+                            <li><a href="diabetes-nutrition" class="dropdown-link">Diabetes Nutrition</a></li>
+                            <li><a href="thyroid-support" class="dropdown-link">Thyroid Support</a></li>
+                            <li><a href="gut-health" class="dropdown-link">Gut Health</a></li>
+                            <li><a href="womens-wellness" class="dropdown-link">Women's Wellness</a></li>
                         </ul>
                     </li>
                     <li class="nav-item">

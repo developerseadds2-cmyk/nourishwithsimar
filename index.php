@@ -82,6 +82,7 @@
 
     <!-- My Nutrition Focus Areas -->
     <section class="focus-areas-section" id="services">
+        <img src="images/Realistic%20Green%20Leaf%20Branch%20Illustration.png" alt="" class="home-leaf home-leaf-right" aria-hidden="true">
         <div class="container">
             <div class="decorated-heading">
                 <span class="heading-line" aria-hidden="true"></span>
@@ -95,27 +96,27 @@
                     <span class="focus-label">Weight<br>Management</span>
                 </a>
 
-                <a href="services#pcos-hormonal" class="focus-card focus-tint-2">
+                <a href="pcos-hormonal" class="focus-card focus-tint-2">
                     <div class="focus-icon"><i class="fa-solid fa-venus" aria-hidden="true"></i></div>
                     <span class="focus-label">PCOS &amp;<br>Hormonal Health</span>
                 </a>
 
-                <a href="services#diabetes-nutrition" class="focus-card focus-tint-3">
+                <a href="diabetes-nutrition" class="focus-card focus-tint-3">
                     <div class="focus-icon"><i class="fa-solid fa-droplet" aria-hidden="true"></i></div>
                     <span class="focus-label">Diabetes<br>Nutrition</span>
                 </a>
 
-                <a href="services#thyroid-support" class="focus-card focus-tint-4">
+                <a href="thyroid-support" class="focus-card focus-tint-4">
                     <div class="focus-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
                     <span class="focus-label">Thyroid<br>Support</span>
                 </a>
 
-                <a href="services#gut-health" class="focus-card focus-tint-3">
+                <a href="gut-health" class="focus-card focus-tint-3">
                     <div class="focus-icon"><i class="fa-solid fa-bacterium" aria-hidden="true"></i></div>
                     <span class="focus-label">Gut<br>Health</span>
                 </a>
 
-                <a href="services#womens-wellness" class="focus-card focus-tint-2">
+                <a href="womens-wellness" class="focus-card focus-tint-2">
                     <div class="focus-icon"><i class="fa-solid fa-spa" aria-hidden="true"></i></div>
                     <span class="focus-label">Women's<br>Wellness</span>
                 </a>
@@ -130,6 +131,7 @@
 
     <!-- About Me / Meet Your Dietitian -->
     <section class="about-section" id="about">
+        <img src="images/Realistic%20Green%20Leaf%20Branch%20Illustration.png" alt="" class="home-leaf home-leaf-left" aria-hidden="true">
         <div class="container about-3col">
             <div class="about-bowl-wrap">
                 <div class="about-bowl-bg">
@@ -218,6 +220,7 @@
 
     <!-- Programs Designed for Lasting Results -->
     <section class="plans-section" id="plans">
+        <img src="images/Realistic%20Green%20Leaf%20Branch%20Illustration.png" alt="" class="home-leaf home-leaf-right" aria-hidden="true">
         <div class="container">
             <div class="decorated-heading">
                 <span class="heading-line" aria-hidden="true"></span>
@@ -365,6 +368,7 @@
 
     <!-- Real Stories, Real Transformations -->
     <section class="testimonials-section">
+        <img src="images/Realistic%20Green%20Leaf%20Branch%20Illustration.png" alt="" class="home-leaf home-leaf-left" aria-hidden="true">
         <div class="container">
             <div class="decorated-heading">
                 <span class="heading-line" aria-hidden="true"></span>

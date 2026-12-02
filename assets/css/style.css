@@ -569,6 +569,40 @@ body {
     flex-shrink: 0;
 }
 
+.focus-areas-section,
+.about-section,
+.plans-section,
+.testimonials-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-leaf {
+    position: absolute;
+    width: 115px;
+    height: auto;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.78;
+}
+
+.home-leaf-left {
+    top: 30px;
+    left: -18px;
+}
+
+.home-leaf-right {
+    top: 30px;
+    right: -18px;
+    transform: scaleX(-1);
+}
+
+@media (max-width: 860px) {
+    .home-leaf {
+        display: none;
+    }
+}
+
 /* =========================================
    Nutrition Focus Areas
 ========================================= */
@@ -611,6 +645,11 @@ body {
     gap: 16px;
 }
 
+.focus-areas-section .container {
+    position: relative;
+    z-index: 1;
+}
+
 .focus-card {
     display: flex;
     flex-direction: column;
@@ -622,6 +661,7 @@ body {
     padding: 24px 12px;
     text-decoration: none;
     color: var(--text-dark);
+    cursor: pointer;
     transition: transform var(--transition), box-shadow var(--transition);
 }
 
