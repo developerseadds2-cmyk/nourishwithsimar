@@ -25,12 +25,12 @@ $currentPage = basename($_SERVER['PHP_SELF']);
     <header class="site-header" id="siteHeader">
         <div class="container header-inner">
             <a href="./" class="brand-logo" aria-label="Nourish with Simar Home">
-                <img src="images/logoo.jpeg" alt="Nourish with Simar Logo" class="logo-img">
+                <img src="images/nourish-logo.png" alt="Nourish with Simar Logo" class="logo-img">
             </a>
 
             <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
                 <div class="mobile-drawer-header">
-                    <img src="images/logoo.jpeg" alt="Nourish with Simar Logo" class="drawer-logo-img">
+                    <img src="images/nourish-logo.png" alt="Nourish with Simar Logo" class="drawer-logo-img">
                 </div>
                 <ul class="nav-list">
                     <li class="nav-item">
@@ -40,12 +40,12 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                         <a href="about" class="nav-link <?php echo ($currentPage === 'about.php') ? 'active' : ''; ?>">About</a>
                     </li>
                     <li class="nav-item has-dropdown">
-                        <button type="button" class="nav-link dropdown-toggle <?php echo ($currentPage === 'services.php') ? 'active' : ''; ?>" aria-expanded="false" aria-controls="servicesMenu">
+                        <button type="button" class="nav-link dropdown-toggle <?php echo ($currentPage === 'services.php' || $currentPage === 'weight-management.php') ? 'active' : ''; ?>" aria-expanded="false" aria-controls="servicesMenu">
                             Services
                             <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
                         </button>
                         <ul class="dropdown-menu" id="servicesMenu">
-                            <li><a href="services#weight-management" class="dropdown-link">Weight Management</a></li>
+                            <li><a href="weight-management" class="dropdown-link">Weight Management</a></li>
                             <li><a href="services#pcos-hormonal" class="dropdown-link">PCOS &amp; Hormonal Health</a></li>
                             <li><a href="services#diabetes-nutrition" class="dropdown-link">Diabetes Nutrition</a></li>
                             <li><a href="services#thyroid-support" class="dropdown-link">Thyroid Support</a></li>

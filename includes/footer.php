@@ -2,7 +2,7 @@
         <div class="container footer-main">
             <div class="footer-brand">
                 <a href="./" class="footer-logo-link" aria-label="Nourish with Simar Home">
-                    <img src="images/logoo.jpeg" alt="Nourish with Simar Logo" class="footer-logo-img">
+                    <img src="images/nourish-logo-white.png" alt="Nourish with Simar Logo" class="footer-logo-img">
                 </a>
                 <p class="footer-tagline">DIETITIAN &amp; WELLNESS CONSULTANT</p>
             </div>

@@ -90,7 +90,7 @@
             </div>
 
             <div class="focus-grid">
-                <a href="services#weight-management" class="focus-card focus-tint-1">
+                <a href="weight-management" class="focus-card focus-tint-1">
                     <div class="focus-icon"><i class="fa-solid fa-weight-scale" aria-hidden="true"></i></div>
                     <span class="focus-label">Weight<br>Management</span>
                 </a>
@@ -139,14 +139,14 @@
 
             <div class="about-content">
                 <p class="section-eyebrow">ABOUT ME</p>
-                <h2 class="section-title">Meet Your <span>Dietitian</span></h2>
+                <h2 class="section-title">Meet Dietitian <span>Simarpreet</span></h2>
                 <p class="section-text">
-                    Hi, I'm Simar — a qualified Dietitian &amp; Wellness Consultant passionate about helping you build a healthier, happier and more balanced life through personalized, sustainable nutrition.
+                    Science-led Nutrition. Personalised Care. Healthier Living. I am a Clinical Dietitian and Certified Diabetes Educator (M.Sc. Food &amp; Nutrition, PAU — 2nd Position) with clinical experience at DMC, Deep Hospital, and GTB Hospital, Ludhiana.
                 </p>
                 <ul class="about-checklist">
-                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Evidence-based &amp; practical approach</li>
-                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Personalized plans for your unique goals</li>
-                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Long-term, lifestyle-focused results</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Clinical Dietitian &amp; Certified Diabetes Educator</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Global personalised nutrition care since 2023</li>
+                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Science-led, practical meal planning for sustainable results</li>
                 </ul>
                 <a href="about" class="btn-primary-pill">
                     <span>Know More About Me</span>
@@ -157,16 +157,16 @@
             <div class="about-stats-card">
                 <div class="stats-leaf"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
                 <div class="stat-row">
-                    <span class="stat-number">5+ Years</span>
-                    <span class="stat-label">of Experience</span>
+                    <span class="stat-number">2nd Rank</span>
+                    <span class="stat-label">B.Sc. &amp; M.Sc. PAU</span>
                 </div>
                 <div class="stat-row">
-                    <span class="stat-number">500+</span>
-                    <span class="stat-label">Clients Guided</span>
+                    <span class="stat-number">CDE</span>
+                    <span class="stat-label">Certified Diabetes Educator</span>
                 </div>
                 <div class="stat-row">
-                    <span class="stat-number">100%</span>
-                    <span class="stat-label">Personalized Care</span>
+                    <span class="stat-number">Since 2023</span>
+                    <span class="stat-label">Global Online Care</span>
                 </div>
             </div>
         </div>
@@ -263,6 +263,106 @@
         </div>
     </section>
 
+    <!-- Client Transformations -->
+    <section class="transformations-section" id="transformations">
+        <div class="container">
+            <div class="decorated-heading">
+                <span class="heading-line" aria-hidden="true"></span>
+                <h2 class="section-title-inline">Client <span>Transformations</span></h2>
+                <span class="heading-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="transformations-slider-wrap">
+                <button type="button" class="slider-nav-btn" id="transPrev" aria-label="Previous transformation">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+
+                <div class="transformations-viewport">
+                    <div class="transformations-grid" id="transformationsTrack">
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/Transformations/gagan.jpg" alt="Gagan Transformation - Australia" class="transformation-img">
+                        <span class="transformation-tag">PCOD/PMOS Weight Loss</span>
+                    </div>
+                    <div class="transformation-body">
+                        <h3>Gagan <span>Australia</span></h3>
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>75 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>65 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/Transformations/GUNJAN.jpg" alt="Gunjan Transformation - Canada" class="transformation-img">
+                        <span class="transformation-tag">Post Menopausal Weight Loss</span>
+                    </div>
+                    <div class="transformation-body">
+                        <h3>Gunjan <span>Canada</span></h3>
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>86 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>78 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/Transformations/SURBHI.png" alt="Surbhi Transformation - Canada" class="transformation-img">
+                        <span class="transformation-tag">Thyroid Weight Loss</span>
+                    </div>
+                    <div class="transformation-body">
+                        <h3>Surbhi <span>Canada</span></h3>
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>81.6 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>65 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/Transformations/SIMRANPREET.jpg" alt="Simranpreet Transformation - India" class="transformation-img">
+                        <span class="transformation-tag">Post Partum Weight Loss</span>
+                    </div>
+                    <div class="transformation-body">
+                        <h3>Simranpreet <span>India</span></h3>
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>87 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>77 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/Transformations/PRIYANKA.jpg" alt="Priyanka Transformation - Canada" class="transformation-img">
+                        <span class="transformation-tag">Thyroid Weight Loss</span>
+                    </div>
+                    <div class="transformation-body">
+                        <h3>Priyanka <span>Canada</span></h3>
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>83.3 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>76 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+                    </div>
+                </div>
+
+                <button type="button" class="slider-nav-btn" id="transNext" aria-label="Next transformation">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
     <!-- Real Stories, Real Transformations -->
     <section class="testimonials-section">
         <div class="container">
@@ -272,45 +372,123 @@
                 <span class="heading-line" aria-hidden="true"></span>
             </div>
 
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Client Ananya" class="testimonial-avatar">
-                    <div class="testimonial-content">
-                        <p class="testimonial-text">"Simar's plan was practical, easy to follow, and gave me real, lasting results."</p>
-                        <div class="stars" aria-label="5 out of 5 stars">
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+            <div class="testimonials-marquee">
+                <!-- Row 1: Right to Left -->
+                <div class="marquee-row marquee-row-left">
+                    <div class="marquee-track">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars">
+                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                                </div>
+                                <p class="testimonial-text">"I've been associated with Simar since 2024, and I trust her completely with my family's nutrition. My husband, daughter, and I are all under her care, and we are extremely happy with her support."</p>
+                                <div class="testimonial-author"><strong>Gunjan</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars">
+                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                                </div>
+                                <p class="testimonial-text">"Despite living in the US and having a busy work schedule, her constant support and easy-to-follow plans made everything effortless. Incredible changes in my weight, skin, and overall well-being."</p>
+                                <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars">
+                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                                </div>
+                                <p class="testimonial-text">"Especially with my bloating, you helped me understand my body. You encouraged me to go for 5K walks and shared very easy, quick home recipes—nothing complex."</p>
+                                <div class="testimonial-author"><strong>Sandeep</strong><span>Dubai</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Duplicate for seamless loop -->
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"I've been associated with Simar since 2024, and I trust her completely with my family's nutrition. My husband, daughter, and I are all under her care, and we are extremely happy with her support."</p>
+                                <div class="testimonial-author"><strong>Gunjan</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"Despite living in the US and having a busy work schedule, her constant support and easy-to-follow plans made everything effortless. Incredible changes in my weight, skin, and overall well-being."</p>
+                                <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"Especially with my bloating, you helped me understand my body. You encouraged me to go for 5K walks and shared very easy, quick home recipes—nothing complex."</p>
+                                <div class="testimonial-author"><strong>Sandeep</strong><span>Dubai</span></div>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="testimonial-card">
-                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Client Harpreet" class="testimonial-avatar">
-                    <div class="testimonial-content">
-                        <p class="testimonial-text">"My PCOS symptoms have improved so much. The guidance was personalized and truly supportive."</p>
-                        <div class="stars" aria-label="5 out of 5 stars">
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <!-- Row 2: Left to Right -->
+                <div class="marquee-row marquee-row-right">
+                    <div class="marquee-track">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars">
+                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                                </div>
+                                <p class="testimonial-text">"Her meal plans and recipes are simple, delicious, and easy to follow. With her guidance, I've achieved healthy and sustainable weight loss. Truly grateful for her encouragement."</p>
+                                <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
+                            </div>
                         </div>
-                    </div>
-                </div>
 
-                <div class="testimonial-card">
-                    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=200&q=80" alt="Client Priya" class="testimonial-avatar">
-                    <div class="testimonial-content">
-                        <p class="testimonial-text">"A very knowledgeable and caring dietitian. The focus on long-term habits made all the difference for me."</p>
-                        <div class="stars" aria-label="5 out of 5 stars">
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
-                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars">
+                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                                </div>
+                                <p class="testimonial-text">"The diet plans are simple and easy to make based on my work schedule. She is always just one call away. My periods have become regular and I have lost around 10 kgs."</p>
+                                <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars">
+                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                                </div>
+                                <p class="testimonial-text">"Her personalised diet plans are healthy, delicious, practical, and easy to follow. She focuses on sustainable habits rather than restrictions or starving. Highly recommend!"</p>
+                                <div class="testimonial-author"><strong>Manpreet</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Duplicate for seamless loop -->
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"Her meal plans and recipes are simple, delicious, and easy to follow. With her guidance, I've achieved healthy and sustainable weight loss. Truly grateful for her encouragement."</p>
+                                <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"The diet plans are simple and easy to make based on my work schedule. She is always just one call away. My periods have become regular and I have lost around 10 kgs."</p>
+                                <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"Her personalised diet plans are healthy, delicious, practical, and easy to follow. She focuses on sustainable habits rather than restrictions or starving. Highly recommend!"</p>
+                                <div class="testimonial-author"><strong>Manpreet</strong><span>Canada</span></div>
+                            </div>
                         </div>
                     </div>
                 </div>

@@ -105,8 +105,24 @@ document.addEventListener('DOMContentLoaded', () => {
         { selector: '.about-stats-card', extraClass: 'reveal-right' },
         { selector: '.step-card', stagger: true },
         { selector: '.program-card', stagger: true },
+        { selector: '.transformation-card', stagger: true },
         { selector: '.testimonial-card', stagger: true },
-        { selector: '.cta-banner', extraClass: 'reveal-scale' }
+        { selector: '.cta-banner', extraClass: 'reveal-scale' },
+        { selector: '.wm-breadcrumb', extraClass: 'reveal-left' },
+        { selector: '.wm-hero-header', extraClass: '' },
+        { selector: '.wm-collage-card', stagger: true },
+        { selector: '.wm-hero-footer', extraClass: '' },
+        { selector: '.wm-approach-grid', extraClass: '' },
+        { selector: '.wm-interactive-box', extraClass: 'reveal-scale' },
+        { selector: '.wm-philosophy-intro', extraClass: 'reveal-left' },
+        { selector: '.wm-plate-diagram', extraClass: 'reveal-right' },
+        { selector: '.wm-day-intro', extraClass: 'reveal-left' },
+        { selector: '.wm-day-card', stagger: true },
+        { selector: '.wm-progress-left', extraClass: 'reveal-left' },
+        { selector: '.wm-progress-list li', stagger: true },
+        { selector: '.wm-faq-intro', extraClass: 'reveal-left' },
+        { selector: '.wm-faq-item', stagger: true },
+        { selector: '.wm-cta-banner', extraClass: 'reveal-scale' }
     ];
 
     const revealElements = [];
@@ -143,6 +159,141 @@ document.addEventListener('DOMContentLoaded', () => {
         revealElements.forEach((el) => observer.observe(el));
     } else {
         revealElements.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Transformations Slider
+    const transTrack = document.getElementById('transformationsTrack');
+    const transPrev = document.getElementById('transPrev');
+    const transNext = document.getElementById('transNext');
+
+    if (transTrack && transPrev && transNext) {
+        const cards = transTrack.querySelectorAll('.transformation-card');
+        let currentIndex = 0;
+
+        const getCardsPerView = () => {
+            if (window.innerWidth <= 680) return 1;
+            if (window.innerWidth <= 860) return 2;
+            return 3;
+        };
+
+        const updateSlider = () => {
+            if (window.innerWidth <= 680) {
+                transTrack.style.transform = '';
+                return;
+            }
+            const perView = getCardsPerView();
+            const maxIndex = Math.max(0, cards.length - perView);
+            if (currentIndex > maxIndex) currentIndex = maxIndex;
+
+            const cardWidth = cards[0].getBoundingClientRect().width;
+            const gap = 24;
+            transTrack.style.transform = `translateX(-${currentIndex * (cardWidth + gap)}px)`;
+
+            transPrev.disabled = currentIndex === 0;
+            transNext.disabled = currentIndex >= maxIndex;
+        };
+
+        transPrev.addEventListener('click', () => {
+            if (currentIndex > 0) {
+                currentIndex -= 1;
+                updateSlider();
+            }
+        });
+
+        transNext.addEventListener('click', () => {
+            const maxIndex = Math.max(0, cards.length - getCardsPerView());
+            if (currentIndex < maxIndex) {
+                currentIndex += 1;
+                updateSlider();
+            }
+        });
+
+        window.addEventListener('resize', updateSlider);
+        updateSlider();
+    }
+
+    // Weight Management: Interactive "What brings you here?" Tabs
+    const wmTabBtns = document.querySelectorAll('.wm-tab-btn');
+    const wmTabImg = document.getElementById('wmTabImg');
+    const wmTabNum = document.getElementById('wmTabNum');
+    const wmTabTitle = document.getElementById('wmTabTitle');
+    const wmTabDesc = document.getElementById('wmTabDesc');
+
+    if (wmTabBtns.length && wmTabImg && wmTabNum && wmTabTitle && wmTabDesc) {
+        let activeTabIndex = 0;
+
+        const activateTab = (index) => {
+            const btn = wmTabBtns[index];
+            if (!btn) return;
+            wmTabBtns.forEach((b) => b.classList.remove('active'));
+            btn.classList.add('active');
+            wmTabNum.textContent = btn.dataset.step || '01';
+            wmTabTitle.textContent = btn.dataset.title || '';
+            wmTabDesc.textContent = btn.dataset.desc || '';
+            if (btn.dataset.img) wmTabImg.src = btn.dataset.img;
+            activeTabIndex = index;
+        };
+
+        let autoPlayTimer = setInterval(() => {
+            activateTab((activeTabIndex + 1) % wmTabBtns.length);
+        }, 4000);
+
+        wmTabBtns.forEach((btn, idx) => {
+            btn.addEventListener('click', () => {
+                activateTab(idx);
+                clearInterval(autoPlayTimer);
+                autoPlayTimer = setInterval(() => {
+                    activateTab((activeTabIndex + 1) % wmTabBtns.length);
+                }, 4000);
+            });
+        });
+    }
+
+    // Weight Management: FAQ Accordion
+    const faqItems = document.querySelectorAll('.wm-faq-item');
+    faqItems.forEach((item) => {
+        const qBtn = item.querySelector('.wm-faq-question');
+        if (!qBtn) return;
+        qBtn.addEventListener('click', () => {
+            const isOpen = item.classList.toggle('open');
+            qBtn.setAttribute('aria-expanded', String(isOpen));
+            const icon = qBtn.querySelector('i');
+            if (icon) {
+                icon.classList.toggle('fa-plus', !isOpen);
+                icon.classList.toggle('fa-minus', isOpen);
+            }
+        });
+    });
+
+    // Scroll-Linked Parallax on Weight Management Images
+    const parallaxImgs = document.querySelectorAll(
+        '.wm-collage-card img, .wm-day-img-wrap img'
+    );
+
+    if (parallaxImgs.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let ticking = false;
+
+        const updateParallax = () => {
+            const vh = window.innerHeight;
+            parallaxImgs.forEach((img) => {
+                const rect = img.parentElement.getBoundingClientRect();
+                if (rect.bottom > 0 && rect.top < vh) {
+                    const progress = (rect.top + rect.height / 2 - vh / 2) / vh;
+                    const offset = Math.max(-24, Math.min(24, progress * -32));
+                    img.style.transform = `translateY(${offset.toFixed(1)}px) scale(1.08)`;
+                }
+            });
+            ticking = false;
+        };
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(updateParallax);
+                ticking = true;
+            }
+        }, { passive: true });
+
+        updateParallax();
     }
 
     // Contact Form AJAX Submit + Loader (No Page Refresh)
