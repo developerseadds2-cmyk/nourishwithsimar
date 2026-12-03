@@ -20,16 +20,16 @@
 
             <div class="wm-collage">
                 <div class="wm-collage-card wm-card-left">
-                    <img src="images/Green%20and%20Gold%20Wellness%20Still%20Life.png" alt="Hormone-balancing nutrition">
+                    <img src="images/PCOS%20Hormonal%20Health%20Wellness%20Still%20Life.png" alt="PCOS Hormonal Health Wellness Still Life">
                     <span class="wm-collage-tag">01 / NOURISH</span>
                 </div>
 
                 <div class="wm-collage-card wm-card-center">
-                    <img src="images/Meditative%20Wellness%20and%20Balance%20Pose.png" alt="Hormonal balance and calm">
+                    <img src="images/Holistic%20PCOS%20Wellness%20and%20Balance.png" alt="Holistic PCOS Wellness and Balance">
                 </div>
 
                 <div class="wm-collage-card wm-card-right">
-                    <img src="images/Nourishing%20Indian%20Wellness%20Meal%20Flat%20Lay.png" alt="Anti-inflammatory Indian meal">
+                    <img src="images/Vibrant%20Healthy%20Salmon%20Nourish%20Bowl.png" alt="Vibrant Healthy Salmon Nourish Bowl">
                     <span class="wm-collage-tag">02 / THRIVE</span>
                 </div>
             </div>
@@ -170,23 +170,23 @@
                     <p class="section-eyebrow">LET'S START WITH YOU</p>
                     <h2 class="wm-box-heading">What brings you here?</h2>
                     <div class="wm-tab-list" role="tablist">
-                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Support regular, natural cycles." data-desc="Target insulin resistance and inflammation with hormone-friendly meals tailored to your cycle." data-img="images/Healthy%20Balance%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Support regular, natural cycles." data-desc="Target insulin resistance and inflammation with hormone-friendly meals tailored to your cycle." data-img="images/Menstrual%20Wellness%20and%20Nourishing%20Balance.png">
                             <span><strong>01</strong> I have irregular periods</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Overcome stubborn PCOS weight." data-desc="Lose weight sustainably without starving, by stabilizing blood sugar and cortisol levels." data-img="images/Healthy%20Smoothie%20and%20Avocado%20Toast%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Overcome stubborn PCOS weight." data-desc="Lose weight sustainably without starving, by stabilizing blood sugar and cortisol levels." data-img="images/PCOS%20Wellness%20and%20Weight%20Balance.png">
                             <span><strong>02</strong> I struggle with PCOS weight gain</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Calm hormonal acne &amp; hair fall." data-desc="Nourish your body with anti-inflammatory, micronutrient-rich foods for clearer skin and stronger hair." data-img="images/Balanced%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Calm hormonal acne &amp; hair fall." data-desc="Nourish your body with anti-inflammatory, micronutrient-rich foods for clearer skin and stronger hair." data-img="images/Nourishing%20Beauty%20and%20Wellness%20Feast.png">
                             <span><strong>03</strong> I deal with acne or hair fall</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Restore steady daily energy." data-desc="Eliminate afternoon crashes, sugar cravings, and chronic fatigue with balanced meals." data-img="images/Healthy%20Meal%20Planning%20Lifestyle.png">
+                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Restore steady daily energy." data-desc="Eliminate afternoon crashes, sugar cravings, and chronic fatigue with balanced meals." data-img="images/Balanced%20Meals,%20Brighter%20Energy.png">
                             <span><strong>04</strong> I feel fatigued &amp; have cravings</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Preconception &amp; fertility nutrition." data-desc="Prepare your body naturally with targeted nutrients for reproductive health and hormonal harmony." data-img="images/Fresh%20Salad%20Bowl%20with%20Lemon-Mint%20Water.png">
+                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Preconception &amp; fertility nutrition." data-desc="Prepare your body naturally with targeted nutrients for reproductive health and hormonal harmony." data-img="images/PCOS%20Wellness%20Salad%20and%20Uterus%20Model.png">
                             <span><strong>05</strong> I am planning for pregnancy</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
@@ -194,7 +194,7 @@
                 </div>
 
                 <div class="wm-tab-photo-col">
-                    <img id="wmTabImg" src="images/Healthy%20Balance%20Wellness%20Still%20Life.png" alt="PCOS balanced meal">
+                    <img id="wmTabImg" src="images/Menstrual%20Wellness%20and%20Nourishing%20Balance.png" alt="PCOS balanced meal">
                 </div>
 
                 <div class="wm-tab-detail-col">

@@ -382,31 +382,33 @@
                     <div class="marquee-track">
                         <div class="testimonial-card">
                             <div class="testimonial-content">
-                                <div class="stars" aria-label="5 out of 5 stars">
-                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
-                                </div>
-                                <p class="testimonial-text">"I've been associated with Simar since 2024, and I trust her completely with my family's nutrition. My husband, daughter, and I are all under her care, and we are extremely happy with her support."</p>
-                                <div class="testimonial-author"><strong>Gunjan</strong><span>Canada</span></div>
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"I had a wonderful experience with Dietitian Simarpreet. Her personalised diet plan was simple, practical, and based on home-cooked meals, with clearly defined portions and timings. I noticed improvements in my digestion, energy, and gut health. Her weekly follow-ups kept me motivated and disciplined!"</p>
+                                <div class="testimonial-author"><strong>Jasveer</strong><span>India</span></div>
                             </div>
                         </div>
 
                         <div class="testimonial-card">
                             <div class="testimonial-content">
-                                <div class="stars" aria-label="5 out of 5 stars">
-                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
-                                </div>
-                                <p class="testimonial-text">"Despite living in the US and having a busy work schedule, her constant support and easy-to-follow plans made everything effortless. Incredible changes in my weight, skin, and overall well-being."</p>
-                                <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"I’ve had a great experience with Dietitian Simarpreet! The simple, homemade diet plan fits my lifestyle and food preferences. Within weeks, I noticed improvements in my energy, digestion, and overall health."</p>
+                                <div class="testimonial-author"><strong>Jasmine</strong><span>Canada</span></div>
                             </div>
                         </div>
 
                         <div class="testimonial-card">
                             <div class="testimonial-content">
-                                <div class="stars" aria-label="5 out of 5 stars">
-                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
-                                </div>
-                                <p class="testimonial-text">"Especially with my bloating, you helped me understand my body. You encouraged me to go for 5K walks and shared very easy, quick home recipes—nothing complex."</p>
-                                <div class="testimonial-author"><strong>Sandeep</strong><span>Dubai</span></div>
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"I am having such a great experience working with Simar! Her meal plans and recipes are simple, delicious, and easy to follow — I actually look forward to my meals now! What I appreciate most is how attentive and supportive she is. Thanks to her guidance, I’ve been able to lose weight in a healthy and sustainable way."</p>
+                                <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"I’m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
+                                <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
                             </div>
                         </div>
 
@@ -414,24 +416,32 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"I've been associated with Simar since 2024, and I trust her completely with my family's nutrition. My husband, daughter, and I are all under her care, and we are extremely happy with her support."</p>
-                                <div class="testimonial-author"><strong>Gunjan</strong><span>Canada</span></div>
+                                <p class="testimonial-text">"I had a wonderful experience with Dietitian Simarpreet. Her personalised diet plan was simple, practical, and based on home-cooked meals, with clearly defined portions and timings. I noticed improvements in my digestion, energy, and gut health. Her weekly follow-ups kept me motivated and disciplined!"</p>
+                                <div class="testimonial-author"><strong>Jasveer</strong><span>India</span></div>
                             </div>
                         </div>
 
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"Despite living in the US and having a busy work schedule, her constant support and easy-to-follow plans made everything effortless. Incredible changes in my weight, skin, and overall well-being."</p>
-                                <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
+                                <p class="testimonial-text">"I’ve had a great experience with Dietitian Simarpreet! The simple, homemade diet plan fits my lifestyle and food preferences. Within weeks, I noticed improvements in my energy, digestion, and overall health."</p>
+                                <div class="testimonial-author"><strong>Jasmine</strong><span>Canada</span></div>
                             </div>
                         </div>
 
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"Especially with my bloating, you helped me understand my body. You encouraged me to go for 5K walks and shared very easy, quick home recipes—nothing complex."</p>
-                                <div class="testimonial-author"><strong>Sandeep</strong><span>Dubai</span></div>
+                                <p class="testimonial-text">"I am having such a great experience working with Simar! Her meal plans and recipes are simple, delicious, and easy to follow — I actually look forward to my meals now! What I appreciate most is how attentive and supportive she is. Thanks to her guidance, I’ve been able to lose weight in a healthy and sustainable way."</p>
+                                <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"I’m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
+                                <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
                             </div>
                         </div>
                     </div>
@@ -442,31 +452,33 @@
                     <div class="marquee-track">
                         <div class="testimonial-card">
                             <div class="testimonial-content">
-                                <div class="stars" aria-label="5 out of 5 stars">
-                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
-                                </div>
-                                <p class="testimonial-text">"Her meal plans and recipes are simple, delicious, and easy to follow. With her guidance, I've achieved healthy and sustainable weight loss. Truly grateful for her encouragement."</p>
-                                <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"My experience with Simarpreet has been absolutely wonderful! She takes the time to understand your cravings, preferences, lifestyle and requirements, and thoughtfully adjusts your weekly diet plan. She makes healthy living feel less like a restriction and more like a lifestyle you genuinely want to embrace."</p>
+                                <div class="testimonial-author"><strong>Priyanshi</strong><span>India</span></div>
                             </div>
                         </div>
 
                         <div class="testimonial-card">
                             <div class="testimonial-content">
-                                <div class="stars" aria-label="5 out of 5 stars">
-                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
-                                </div>
-                                <p class="testimonial-text">"The diet plans are simple and easy to make based on my work schedule. She is always just one call away. My periods have become regular and I have lost around 10 kgs."</p>
-                                <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
-                            </div>
-                        </div>
-
-                        <div class="testimonial-card">
-                            <div class="testimonial-content">
-                                <div class="stars" aria-label="5 out of 5 stars">
-                                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
-                                </div>
-                                <p class="testimonial-text">"Her personalised diet plans are healthy, delicious, practical, and easy to follow. She focuses on sustainable habits rather than restrictions or starving. Highly recommend!"</p>
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"I had a wonderful experience with Dietitian Simar! Her personalised diet plans are healthy, practical, delicious, and easy to follow. She focuses on building healthy habits rather than unnecessary restrictions or starving yourself."</p>
                                 <div class="testimonial-author"><strong>Manpreet</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"My weight loss journey has been going insanely good even from living in the US! Despite the time difference, Simar is amazing at replying. I’ve gotten so many compliments about my skin, weight loss, and energy, and the recipes are delicious!"</p>
+                                <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"I am connected with Simar since 2024 and cannot trust anyone else when it comes to keeping blood levels normal. My husband, daughter, and I are all under her care. Thanks Simar for being our family dietitian!"</p>
+                                <div class="testimonial-author"><strong>Gunjan</strong><span>Canada</span></div>
                             </div>
                         </div>
 
@@ -474,24 +486,32 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"Her meal plans and recipes are simple, delicious, and easy to follow. With her guidance, I've achieved healthy and sustainable weight loss. Truly grateful for her encouragement."</p>
-                                <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
+                                <p class="testimonial-text">"My experience with Simarpreet has been absolutely wonderful! She takes the time to understand your cravings, preferences, lifestyle and requirements, and thoughtfully adjusts your weekly diet plan. She makes healthy living feel less like a restriction and more like a lifestyle you genuinely want to embrace."</p>
+                                <div class="testimonial-author"><strong>Priyanshi</strong><span>India</span></div>
                             </div>
                         </div>
 
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"The diet plans are simple and easy to make based on my work schedule. She is always just one call away. My periods have become regular and I have lost around 10 kgs."</p>
-                                <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
-                            </div>
-                        </div>
-
-                        <div class="testimonial-card" aria-hidden="true">
-                            <div class="testimonial-content">
-                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"Her personalised diet plans are healthy, delicious, practical, and easy to follow. She focuses on sustainable habits rather than restrictions or starving. Highly recommend!"</p>
+                                <p class="testimonial-text">"I had a wonderful experience with Dietitian Simar! Her personalised diet plans are healthy, practical, delicious, and easy to follow. She focuses on building healthy habits rather than unnecessary restrictions or starving yourself."</p>
                                 <div class="testimonial-author"><strong>Manpreet</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"My weight loss journey has been going insanely good even from living in the US! Despite the time difference, Simar is amazing at replying. I’ve gotten so many compliments about my skin, weight loss, and energy, and the recipes are delicious!"</p>
+                                <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"I am connected with Simar since 2024 and cannot trust anyone else when it comes to keeping blood levels normal. My husband, daughter, and I are all under her care. Thanks Simar for being our family dietitian!"</p>
+                                <div class="testimonial-author"><strong>Gunjan</strong><span>Canada</span></div>
                             </div>
                         </div>
                     </div>

@@ -20,16 +20,16 @@
 
             <div class="wm-collage">
                 <div class="wm-collage-card wm-card-left">
-                    <img src="images/Green%20and%20Gold%20Wellness%20Still%20Life.png" alt="Balanced glycemic nutrition">
+                    <img src="images/Diabetes%20Care%20and%20Healthy%20Living%20Still%20Life.png" alt="Diabetes Care and Healthy Living Still Life">
                     <span class="wm-collage-tag">01 / NOURISH</span>
                 </div>
 
                 <div class="wm-collage-card wm-card-center">
-                    <img src="images/Meditative%20Wellness%20and%20Balance%20Pose.png" alt="Steady energy and metabolic health">
+                    <img src="images/Serene%20Diabetes%20Wellness%20Meditation.png" alt="Serene Diabetes Wellness Meditation">
                 </div>
 
                 <div class="wm-collage-card wm-card-right">
-                    <img src="images/Nourishing%20Indian%20Wellness%20Meal%20Flat%20Lay.png" alt="Diabetic-friendly Indian meal">
+                    <img src="images/Sunlit%20Diabetes-Friendly%20Balanced%20Meal.png" alt="Sunlit Diabetes-Friendly Balanced Meal">
                     <span class="wm-collage-tag">02 / THRIVE</span>
                 </div>
             </div>
@@ -75,23 +75,23 @@
                     <p class="section-eyebrow">LET'S START WITH YOU</p>
                     <h2 class="wm-box-heading">What brings you here?</h2>
                     <div class="wm-tab-list" role="tablist">
-                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Lower &amp; stabilize your HbA1c." data-desc="Learn practical meal pairing and portion timing to keep blood sugar steady all day." data-img="images/Healthy%20Balance%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Lower &amp; stabilize your HbA1c." data-desc="Learn practical meal pairing and portion timing to keep blood sugar steady all day." data-img="images/Glucose%20Wellness%20and%20Timed%20Nourishment.png">
                             <span><strong>01</strong> I want to manage Type 2 Diabetes</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Reverse prediabetes naturally." data-desc="Improve insulin sensitivity early through sustainable food and lifestyle shifts." data-img="images/Healthy%20Smoothie%20and%20Avocado%20Toast%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Reverse prediabetes naturally." data-desc="Improve insulin sensitivity early through sustainable food and lifestyle shifts." data-img="images/Balanced%20Wellness%20for%20Prediabetes.png">
                             <span><strong>02</strong> I have prediabetes or insulin resistance</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Safe gestational diabetes care." data-desc="Nourish both mother and baby while keeping pregnancy blood sugars in range." data-img="images/Balanced%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Safe gestational diabetes care." data-desc="Nourish both mother and baby while keeping pregnancy blood sugars in range." data-img="images/Pregnancy%20Wellness%20Meal%20and%20Care%20Scene.png">
                             <span><strong>03</strong> I have gestational diabetes</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Prevent post-meal sugar spikes." data-desc="Discover simple food order, fibre, and protein strategies for everyday Indian meals." data-img="images/Healthy%20Meal%20Planning%20Lifestyle.png">
+                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Prevent post-meal sugar spikes." data-desc="Discover simple food order, fibre, and protein strategies for everyday Indian meals." data-img="images/Diabetes-Friendly%20Indian%20Thali%20Strategy.png">
                             <span><strong>04</strong> My post-meal sugars fluctuate</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Prevent diabetes complications." data-desc="Protect heart, kidney, and nerve health with clinically guided nutrition." data-img="images/Fresh%20Salad%20Bowl%20with%20Lemon-Mint%20Water.png">
+                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Prevent diabetes complications." data-desc="Protect heart, kidney, and nerve health with clinically guided nutrition." data-img="images/Nourishing%20Shield_%20Heart,%20Kidney,%20and%20Nerve%20Health.png">
                             <span><strong>05</strong> I want long-term metabolic protection</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
@@ -99,7 +99,7 @@
                 </div>
 
                 <div class="wm-tab-photo-col">
-                    <img id="wmTabImg" src="images/Healthy%20Balance%20Wellness%20Still%20Life.png" alt="Diabetes balanced meal">
+                    <img id="wmTabImg" src="images/Glucose%20Wellness%20and%20Timed%20Nourishment.png" alt="Diabetes balanced meal">
                 </div>
 
                 <div class="wm-tab-detail-col">

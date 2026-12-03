@@ -1078,14 +1078,7 @@ body {
 }
 
 .transformation-body h3 {
-    font-family: var(--font-serif);
-    font-size: 1.2rem;
-    color: var(--green-deep);
-    margin-bottom: 12px;
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 8px;
+    display: none;
 }
 
 .transformation-body h3 span {
@@ -1177,6 +1170,8 @@ body {
 .marquee-track .testimonial-card {
     width: 510px;
     flex-shrink: 0;
+    opacity: 1 !important;
+    transform: none !important;
 }
 
 @keyframes marqueeLeft {

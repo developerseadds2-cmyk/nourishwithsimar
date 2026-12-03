@@ -20,16 +20,16 @@
 
             <div class="wm-collage">
                 <div class="wm-collage-card wm-card-left">
-                    <img src="images/Green%20and%20Gold%20Wellness%20Still%20Life.png" alt="Thyroid-supportive nutrition">
+                    <img src="images/Thyroid%20Wellness%20Still%20Life.png" alt="Thyroid Wellness Still Life">
                     <span class="wm-collage-tag">01 / NOURISH</span>
                 </div>
 
                 <div class="wm-collage-card wm-card-center">
-                    <img src="images/Meditative%20Wellness%20and%20Balance%20Pose.png" alt="Metabolic balance and vitality">
+                    <img src="images/Thyroid%20Wellness%20Meditation%20Circle.png" alt="Thyroid Wellness Meditation Circle">
                 </div>
 
                 <div class="wm-collage-card wm-card-right">
-                    <img src="images/Nourishing%20Indian%20Wellness%20Meal%20Flat%20Lay.png" alt="Nutrient-dense Indian meal">
+                    <img src="images/Colorful%20Quinoa%20Wellness%20Plate.png" alt="Colorful Quinoa Wellness Plate">
                     <span class="wm-collage-tag">02 / THRIVE</span>
                 </div>
             </div>
@@ -75,23 +75,23 @@
                     <p class="section-eyebrow">LET'S START WITH YOU</p>
                     <h2 class="wm-box-heading">What brings you here?</h2>
                     <div class="wm-tab-list" role="tablist">
-                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Lose stubborn thyroid weight." data-desc="Support a sluggish metabolism gently with balanced protein, selenium, and zinc-rich foods." data-img="images/Healthy%20Balance%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Lose stubborn thyroid weight." data-desc="Support a sluggish metabolism gently with balanced protein, selenium, and zinc-rich foods." data-img="images/Thyroid%20Wellness%20Nourishment%20Plate.png">
                             <span><strong>01</strong> I struggle with thyroid weight gain</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Beat chronic fatigue &amp; brain fog." data-desc="Address nutrient gaps like iron, B12, and vitamin D to restore steady daily energy." data-img="images/Healthy%20Smoothie%20and%20Avocado%20Toast%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Beat chronic fatigue &amp; brain fog." data-desc="Address nutrient gaps like iron, B12, and vitamin D to restore steady daily energy." data-img="images/Thyroid%20Wellness%20Anti-Inflammatory%20Feast.png">
                             <span><strong>02</strong> I feel tired &amp; sluggish daily</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Calm autoimmune inflammation." data-desc="Support Hashimoto's with gut-friendly, anti-inflammatory nutrition tailored to you." data-img="images/Balanced%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Calm autoimmune inflammation." data-desc="Support Hashimoto's with gut-friendly, anti-inflammatory nutrition tailored to you." data-img="images/Golden%20Thyroid%20and%20Gut%20Wellness%20Still%20Life.png">
                             <span><strong>03</strong> I have Hashimoto's / autoimmune thyroid</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Reduce hair fall &amp; dry skin." data-desc="Nourish hair follicles and skin from within using targeted whole-food micronutrients." data-img="images/Healthy%20Meal%20Planning%20Lifestyle.png">
+                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Reduce hair fall &amp; dry skin." data-desc="Nourish hair follicles and skin from within using targeted whole-food micronutrients." data-img="images/Nourishing%20Glow_%20Hair,%20Skin,%20and%20Wellness.png">
                             <span><strong>04</strong> I experience hair fall &amp; bloating</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Optimize medication absorption." data-desc="Time your meals, coffee, and supplements properly around your thyroid medication." data-img="images/Fresh%20Salad%20Bowl%20with%20Lemon-Mint%20Water.png">
+                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Optimize medication absorption." data-desc="Time your meals, coffee, and supplements properly around your thyroid medication." data-img="images/Thyroid%20Medication%20Timing%20Guide.png">
                             <span><strong>05</strong> I want better TSH &amp; T3/T4 balance</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
@@ -99,7 +99,7 @@
                 </div>
 
                 <div class="wm-tab-photo-col">
-                    <img id="wmTabImg" src="images/Healthy%20Balance%20Wellness%20Still%20Life.png" alt="Thyroid support meal">
+                    <img id="wmTabImg" src="images/Thyroid%20Wellness%20Nourishment%20Plate.png" alt="Thyroid support meal">
                 </div>
 
                 <div class="wm-tab-detail-col">

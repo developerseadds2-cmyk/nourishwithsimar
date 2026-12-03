@@ -234,17 +234,29 @@ document.addEventListener('DOMContentLoaded', () => {
             activeTabIndex = index;
         };
 
-        let autoPlayTimer = setInterval(() => {
-            activateTab((activeTabIndex + 1) % wmTabBtns.length);
-        }, 4000);
+        let autoPlayTimer = null;
+
+        const startAutoPlay = () => {
+            clearInterval(autoPlayTimer);
+            autoPlayTimer = setInterval(() => {
+                const selection = window.getSelection ? window.getSelection().toString() : '';
+                if (selection.length > 0) return;
+                activateTab((activeTabIndex + 1) % wmTabBtns.length);
+            }, 4000);
+        };
+
+        startAutoPlay();
+
+        const interactiveBox = document.querySelector('.wm-interactive-box');
+        if (interactiveBox) {
+            interactiveBox.addEventListener('mouseenter', () => clearInterval(autoPlayTimer));
+            interactiveBox.addEventListener('mouseleave', startAutoPlay);
+        }
 
         wmTabBtns.forEach((btn, idx) => {
             btn.addEventListener('click', () => {
                 activateTab(idx);
-                clearInterval(autoPlayTimer);
-                autoPlayTimer = setInterval(() => {
-                    activateTab((activeTabIndex + 1) % wmTabBtns.length);
-                }, 4000);
+                startAutoPlay();
             });
         });
     }
