@@ -25,7 +25,7 @@
                 </div>
 
                 <div class="wm-collage-card wm-card-center">
-                    <img src="images/Meditative%20Wellness%20and%20Balance%20Pose.png" alt="Holistic women's wellness">
+                    <img src="images/Holistic%20Women%E2%80%99s%20Nutrition%20Journey.png" alt="Holistic Women's Nutrition Journey">
                 </div>
 
                 <div class="wm-collage-card wm-card-right">
