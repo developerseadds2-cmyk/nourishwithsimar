@@ -20,12 +20,12 @@
 
             <div class="wm-collage">
                 <div class="wm-collage-card wm-card-left">
-                    <img src="images/Green%20and%20Gold%20Wellness%20Still%20Life.png" alt="Gut-friendly whole foods">
+                    <img src="images/Nourishing%20Gut%20Wellness%20Companions.png" alt="Nourishing Gut Wellness Companions">
                     <span class="wm-collage-tag">01 / NOURISH</span>
                 </div>
 
                 <div class="wm-collage-card wm-card-center">
-                    <img src="images/Meditative%20Wellness%20and%20Balance%20Pose.png" alt="Digestive calm and comfort">
+                    <img src="images/Nourishing%20Gut%20Wellness%20Meditation.png" alt="Nourishing Gut Wellness Meditation">
                 </div>
 
                 <div class="wm-collage-card wm-card-right">
@@ -75,23 +75,23 @@
                     <p class="section-eyebrow">LET'S START WITH YOU</p>
                     <h2 class="wm-box-heading">What brings you here?</h2>
                     <div class="wm-tab-list" role="tablist">
-                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Say goodbye to daily bloating." data-desc="Identify trigger foods and soothe your digestive tract with gentle, balanced meals." data-img="images/Healthy%20Balance%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn active" data-step="01" data-title="Say goodbye to daily bloating." data-desc="Identify trigger foods and soothe your digestive tract with gentle, balanced meals." data-img="images/Wellness%20Gut%20Healing%20Infographic.png">
                             <span><strong>01</strong> I struggle with bloating &amp; gas</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Calm acidity &amp; acid reflux." data-desc="Restore comfortable digestion with smart meal timing and gut-soothing ingredients." data-img="images/Healthy%20Smoothie%20and%20Avocado%20Toast%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="02" data-title="Calm acidity &amp; acid reflux." data-desc="Restore comfortable digestion with smart meal timing and gut-soothing ingredients." data-img="images/Holistic%20Digestive%20Wellness%20Ritual.png">
                             <span><strong>02</strong> I deal with acidity or heartburn</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Manage IBS &amp; irregular bowels." data-desc="Personalized fibre, hydration, and probiotic strategies for predictable digestion." data-img="images/Balanced%20Wellness%20Still%20Life.png">
+                        <button type="button" class="wm-tab-btn" data-step="03" data-title="Manage IBS &amp; irregular bowels." data-desc="Personalized fibre, hydration, and probiotic strategies for predictable digestion." data-img="images/Glow%20of%20Digestive%20Wellness.png">
                             <span><strong>03</strong> I have IBS or constipation</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Rebuild your gut microbiome." data-desc="Nourish beneficial gut bacteria with prebiotic and fermented home foods." data-img="images/Healthy%20Meal%20Planning%20Lifestyle.png">
+                        <button type="button" class="wm-tab-btn" data-step="04" data-title="Rebuild your gut microbiome." data-desc="Nourish beneficial gut bacteria with prebiotic and fermented home foods." data-img="images/Gut%20Health%20Foods%20and%20Microbiome%20Glow.png">
                             <span><strong>04</strong> I want to improve gut immunity</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
-                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Identify food sensitivities." data-desc="Structured, stress-free guidance to understand what works best for your body." data-img="images/Fresh%20Salad%20Bowl%20with%20Lemon-Mint%20Water.png">
+                        <button type="button" class="wm-tab-btn" data-step="05" data-title="Identify food sensitivities." data-desc="Structured, stress-free guidance to understand what works best for your body." data-img="images/Gut%20Health%20and%20Food%20Sensitivities.png">
                             <span><strong>05</strong> I feel heavy after meals</span>
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </button>
@@ -99,7 +99,7 @@
                 </div>
 
                 <div class="wm-tab-photo-col">
-                    <img id="wmTabImg" src="images/Healthy%20Balance%20Wellness%20Still%20Life.png" alt="Gut health meal">
+                    <img id="wmTabImg" src="images/Wellness%20Gut%20Healing%20Infographic.png" alt="Gut health meal">
                 </div>
 
                 <div class="wm-tab-detail-col">
