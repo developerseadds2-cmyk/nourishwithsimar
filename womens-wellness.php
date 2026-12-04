@@ -37,7 +37,7 @@
             <div class="wm-hero-footer">
                 <h2 class="wm-hero-subtitle">Stronger, balanced, thriving.</h2>
                 <p class="wm-hero-desc">Compassionate, science-led nutrition for menstrual health, pregnancy, postpartum recovery, menopause, and bridal wellness.</p>
-                <a href="contact" class="btn-primary-pill">
+                <a href="contact?goal=womens" class="btn-primary-pill">
                     <span>Begin Your Journey</span>
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
@@ -109,7 +109,7 @@
                     </div>
                     <h3 id="wmTabTitle">Nourishing pregnancy &amp; preconception.</h3>
                     <p id="wmTabDesc">Support fetal development and maternal energy with trimester-specific nutrition.</p>
-                    <a href="contact" class="btn-primary-pill">
+                    <a href="contact?goal=womens" class="btn-primary-pill">
                         <span>This Is for Me</span>
                         <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                     </a>

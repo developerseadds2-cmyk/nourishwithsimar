@@ -56,3 +56,5 @@ My husband me n my daughter all of us are under Simar n we are very happy to hav
 This is a long association with her .
 Thanks Simar for  being our family dietitian.
 Gunjan, canada
+Hi Simar! Just wanted to drop a quick review for you and Healthy Cuisines. Taking my diet from you for the last 2 months has been the best decision—the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective! :raised_hands::green_salad:
+Raman, canada

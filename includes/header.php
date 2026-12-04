@@ -56,16 +56,8 @@ $currentPage = basename($_SERVER['PHP_SELF']);
                     <li class="nav-item">
                         <a href="plans" class="nav-link <?php echo ($currentPage === 'plans.php') ? 'active' : ''; ?>">Plans &amp; Packages</a>
                     </li>
-                    <li class="nav-item has-dropdown">
-                        <button type="button" class="nav-link dropdown-toggle <?php echo ($currentPage === 'resources.php') ? 'active' : ''; ?>" aria-expanded="false" aria-controls="resourcesMenu">
-                            Resources
-                            <i class="fa-solid fa-chevron-down chevron-icon" aria-hidden="true"></i>
-                        </button>
-                        <ul class="dropdown-menu" id="resourcesMenu">
-                            <li><a href="resources#blog" class="dropdown-link">Nutrition Blog</a></li>
-                            <li><a href="resources#recipes" class="dropdown-link">Healthy Recipes</a></li>
-                            <li><a href="resources#faqs" class="dropdown-link">FAQs</a></li>
-                        </ul>
+                    <li class="nav-item">
+                        <a href="gallery" class="nav-link <?php echo ($currentPage === 'gallery.php') ? 'active' : ''; ?>">Gallery</a>
                     </li>
                     <li class="nav-item">
                         <a href="contact" class="nav-link <?php echo ($currentPage === 'contact.php') ? 'active' : ''; ?>">Contact</a>

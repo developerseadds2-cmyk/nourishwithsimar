@@ -17,7 +17,7 @@
                     </ul>
                     <ul>
                         <li><a href="plans">Programs</a></li>
-                        <li><a href="resources">Resources</a></li>
+                        <li><a href="gallery">Gallery</a></li>
                         <li><a href="contact">Contact</a></li>
                     </ul>
                 </div>
@@ -25,8 +25,8 @@
 
             <div class="footer-contact-col">
                 <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@nourishwithsimar.com</p>
-                <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 98765 43210</p>
-                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Online Consultations (Worldwide)</p>
+                <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 88375 39872</p>
+                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ludhiana, Punjab &bull; Online Consultations (Worldwide)</p>
             </div>
 
             <div class="footer-social-col">
@@ -42,6 +42,17 @@
             </div>
         </div>
     </footer>
+
+    <!-- Sticky Floating Action Buttons -->
+    <div class="sticky-fab-group" aria-label="Quick Actions">
+        <a href="contact" class="fab-btn fab-book" aria-label="Book Appointment">
+            <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+            <span>Book Appointment</span>
+        </a>
+        <a href="https://wa.me/918837539872" target="_blank" rel="noopener noreferrer" class="fab-btn fab-whatsapp" aria-label="Chat on WhatsApp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </a>
+    </div>
 
     <script src="assets/js/main.js?v=<?php echo filemtime(__DIR__ . '/../assets/js/main.js'); ?>" defer></script>
 </body>

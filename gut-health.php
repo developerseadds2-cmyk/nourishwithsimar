@@ -37,7 +37,7 @@
             <div class="wm-hero-footer">
                 <h2 class="wm-hero-subtitle">It's about how you digest.</h2>
                 <p class="wm-hero-desc">Gentle, root-cause nutrition for bloating, acidity, IBS, constipation, and stronger digestive immunity.</p>
-                <a href="contact" class="btn-primary-pill">
+                <a href="contact?goal=gut" class="btn-primary-pill">
                     <span>Begin Your Journey</span>
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
@@ -109,7 +109,7 @@
                     </div>
                     <h3 id="wmTabTitle">Say goodbye to daily bloating.</h3>
                     <p id="wmTabDesc">Identify trigger foods and soothe your digestive tract with gentle, balanced meals.</p>
-                    <a href="contact" class="btn-primary-pill">
+                    <a href="contact?goal=gut" class="btn-primary-pill">
                         <span>This Is for Me</span>
                         <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                     </a>

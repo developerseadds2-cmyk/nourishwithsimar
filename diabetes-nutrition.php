@@ -37,7 +37,7 @@
             <div class="wm-hero-footer">
                 <h2 class="wm-hero-subtitle">It's about steady energy.</h2>
                 <p class="wm-hero-desc">Evidence-based glycemic control to help stabilize blood sugar, improve HbA1c, and enjoy normal home-cooked meals.</p>
-                <a href="contact" class="btn-primary-pill">
+                <a href="contact?goal=diabetes" class="btn-primary-pill">
                     <span>Begin Your Journey</span>
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
@@ -109,7 +109,7 @@
                     </div>
                     <h3 id="wmTabTitle">Lower &amp; stabilize your HbA1c.</h3>
                     <p id="wmTabDesc">Learn practical meal pairing and portion timing to keep blood sugar steady all day.</p>
-                    <a href="contact" class="btn-primary-pill">
+                    <a href="contact?goal=diabetes" class="btn-primary-pill">
                         <span>This Is for Me</span>
                         <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                     </a>

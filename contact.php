@@ -11,7 +11,7 @@ $formData = [
     'message' => '',
 ];
 
-$allowedGoals = [
+$serviceGoals = [
     'weight' => 'Weight Management',
     'pcos' => 'PCOS & Hormonal Health',
     'diabetes' => 'Diabetes Nutrition',
@@ -20,6 +20,30 @@ $allowedGoals = [
     'womens' => "Women's Wellness",
     'general' => 'General Wellness',
 ];
+
+$programmeGoals = [
+    'prog-weight' => 'Weight & Wellness Programme',
+    'prog-diabetes' => 'Diabetes & Metabolic Care',
+    'prog-heart' => 'Heart & Cardiovascular Care',
+    'prog-renal' => 'Renal Nutrition Programme',
+    'prog-therapeutic' => 'Therapeutic Nutrition Programme',
+    'prog-hormonal' => "Women's Hormonal Wellness Programme",
+    'prog-fertility' => 'Fertility & Preconception Nutrition',
+    'prog-motherhood' => 'Motherhood Nutrition Programme',
+    'prog-gut' => 'Gut & Digestive Wellness Programme',
+    'prog-skin-hair' => 'Skin, Hair & Nutritional Wellness',
+    'prog-bridal' => 'Bridal Glow & Wellness Plan',
+    'prog-immunity' => 'Immunity & Nutritional Wellness Programme',
+];
+
+$allowedGoals = array_merge($serviceGoals, $programmeGoals);
+
+if ($_SERVER['REQUEST_METHOD'] !== 'POST' && isset($_GET['goal'])) {
+    $preselected = trim($_GET['goal']);
+    if (array_key_exists($preselected, $allowedGoals)) {
+        $formData['goal'] = $preselected;
+    }
+}
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $formData['name'] = trim($_POST['name'] ?? '');
@@ -110,9 +134,9 @@ include 'includes/header.php';
                 <h2>Consultation Details</h2>
                 <p>Available for 1-on-1 online video &amp; phone consultations across India and internationally.</p>
                 <div class="contact-detail-list">
-                    <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> komal@punjabit.co.in</p>
-                    <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 98765 43210</p>
-                    <p><i class="fa-regular fa-clock" aria-hidden="true"></i> Mon – Sat: 10:00 AM – 7:00 PM IST</p>
+                    <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@nourishwithsimar.com</p>
+                    <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 88375 39872</p>
+                    <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ludhiana, Punjab</p>
                     <p><i class="fa-solid fa-globe" aria-hidden="true"></i> Online Consultations (Worldwide)</p>
                 </div>
             </div>
@@ -145,7 +169,7 @@ include 'includes/header.php';
                     </div>
                     <div class="form-group">
                         <label for="phone">Phone / WhatsApp</label>
-                        <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" pattern="[\d\s\+\-\(\)]{7,20}" value="<?php echo htmlspecialchars($formData['phone'], ENT_QUOTES, 'UTF-8'); ?>" required>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 88375 39872" pattern="[\d\s\+\-\(\)]{7,20}" value="<?php echo htmlspecialchars($formData['phone'], ENT_QUOTES, 'UTF-8'); ?>" required>
                     </div>
                 </div>
                 <div class="form-group">
@@ -153,14 +177,23 @@ include 'includes/header.php';
                     <input type="email" id="email" name="email" placeholder="you@example.com" value="<?php echo htmlspecialchars($formData['email'], ENT_QUOTES, 'UTF-8'); ?>" required>
                 </div>
                 <div class="form-group">
-                    <label for="goal">Primary Health Goal</label>
+                    <label for="goal">Service / Programme</label>
                     <select id="goal" name="goal" required>
-                        <option value="">Select a focus area</option>
-                        <?php foreach ($allowedGoals as $key => $label): ?>
-                            <option value="<?php echo $key; ?>" <?php echo ($formData['goal'] === $key) ? 'selected' : ''; ?>>
-                                <?php echo htmlspecialchars($label, ENT_QUOTES, 'UTF-8'); ?>
-                            </option>
-                        <?php endforeach; ?>
+                        <option value="">Select a service or programme</option>
+                        <optgroup label="Services">
+                            <?php foreach ($serviceGoals as $key => $label): ?>
+                                <option value="<?php echo $key; ?>" <?php echo ($formData['goal'] === $key) ? 'selected' : ''; ?>>
+                                    <?php echo htmlspecialchars($label, ENT_QUOTES, 'UTF-8'); ?>
+                                </option>
+                            <?php endforeach; ?>
+                        </optgroup>
+                        <optgroup label="Programmes">
+                            <?php foreach ($programmeGoals as $key => $label): ?>
+                                <option value="<?php echo $key; ?>" <?php echo ($formData['goal'] === $key) ? 'selected' : ''; ?>>
+                                    <?php echo htmlspecialchars($label, ENT_QUOTES, 'UTF-8'); ?>
+                                </option>
+                            <?php endforeach; ?>
+                        </optgroup>
                     </select>
                 </div>
                 <div class="form-group">

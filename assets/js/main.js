@@ -193,10 +193,23 @@ document.addEventListener('DOMContentLoaded', () => {
             transNext.disabled = currentIndex >= maxIndex;
         };
 
+        let transAutoTimer = null;
+
+        const startTransAutoPlay = () => {
+            clearInterval(transAutoTimer);
+            transAutoTimer = setInterval(() => {
+                if (window.innerWidth <= 680) return;
+                const maxIndex = Math.max(0, cards.length - getCardsPerView());
+                currentIndex = currentIndex < maxIndex ? currentIndex + 1 : 0;
+                updateSlider();
+            }, 3500);
+        };
+
         transPrev.addEventListener('click', () => {
             if (currentIndex > 0) {
                 currentIndex -= 1;
                 updateSlider();
+                startTransAutoPlay();
             }
         });
 
@@ -205,11 +218,19 @@ document.addEventListener('DOMContentLoaded', () => {
             if (currentIndex < maxIndex) {
                 currentIndex += 1;
                 updateSlider();
+                startTransAutoPlay();
             }
         });
 
+        const sliderWrap = document.querySelector('.transformations-slider-wrap');
+        if (sliderWrap) {
+            sliderWrap.addEventListener('mouseenter', () => clearInterval(transAutoTimer));
+            sliderWrap.addEventListener('mouseleave', startTransAutoPlay);
+        }
+
         window.addEventListener('resize', updateSlider);
         updateSlider();
+        startTransAutoPlay();
     }
 
     // Weight Management: Interactive "What brings you here?" Tabs
@@ -306,6 +327,45 @@ document.addEventListener('DOMContentLoaded', () => {
         }, { passive: true });
 
         updateParallax();
+    }
+
+    // Plans Page: Interactive Programme Spotlight
+    const planIndexBtns = document.querySelectorAll('.plan-index-btn');
+    const spotlightNum = document.getElementById('spotlightNum');
+    const spotlightTitle = document.getElementById('spotlightTitle');
+    const spotlightDesc = document.getElementById('spotlightDesc');
+    const spotlightIcon = document.getElementById('spotlightIcon');
+    const spotlightCta = document.getElementById('spotlightCta');
+    const progGoalMap = {
+        '01': 'prog-weight',
+        '02': 'prog-diabetes',
+        '03': 'prog-heart',
+        '04': 'prog-renal',
+        '05': 'prog-therapeutic',
+        '06': 'prog-hormonal',
+        '07': 'prog-fertility',
+        '08': 'prog-motherhood',
+        '09': 'prog-gut',
+        '10': 'prog-skin-hair',
+        '11': 'prog-bridal',
+        '12': 'prog-immunity'
+    };
+
+    if (planIndexBtns.length && spotlightNum && spotlightTitle && spotlightDesc && spotlightIcon) {
+        planIndexBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                planIndexBtns.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+                const num = btn.dataset.num || '01';
+                spotlightNum.textContent = num;
+                spotlightTitle.textContent = btn.dataset.title || '';
+                spotlightDesc.textContent = btn.dataset.desc || '';
+                spotlightIcon.className = `fa-solid ${btn.dataset.icon || 'fa-seedling'}`;
+                if (spotlightCta && progGoalMap[num]) {
+                    spotlightCta.href = `contact?goal=${progGoalMap[num]}`;
+                }
+            });
+        });
     }
 
     // Contact Form AJAX Submit + Loader (No Page Refresh)

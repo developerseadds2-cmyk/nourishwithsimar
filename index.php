@@ -230,11 +230,11 @@
 
             <div class="programs-grid">
                 <div class="program-card program-light">
-                    <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?auto=format&fit=crop&w=300&q=80" alt="1-Month Kickstart" class="program-img">
+                    <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?auto=format&fit=crop&w=300&q=80" alt="Weight & Wellness Programme" class="program-img">
                     <div class="program-body">
-                        <h3>1-Month<br>Kickstart</h3>
-                        <p>Build healthy habits and feel the difference.</p>
-                        <a href="plans" class="program-arrow-btn" aria-label="Explore 1-Month Kickstart">
+                        <h3>Weight &amp;<br>Wellness Programme</h3>
+                        <p>Personalised nutrition for sustainable weight loss, fat loss and body transformation.</p>
+                        <a href="weight-management" class="program-arrow-btn" aria-label="Explore Weight & Wellness Programme">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
@@ -242,26 +242,33 @@
 
                 <div class="program-card program-featured">
                     <span class="program-badge">Most Popular</span>
-                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80" alt="3-Month Transformation" class="program-img">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80" alt="Women's Hormonal Wellness Programme" class="program-img">
                     <div class="program-body">
-                        <h3>3-Month<br>Transformation</h3>
-                        <p>Reset your nutrition, restore balance and boost energy.</p>
-                        <a href="plans" class="program-arrow-btn" aria-label="Explore 3-Month Transformation">
+                        <h3>Women’s Hormonal<br>Wellness</h3>
+                        <p>Personalised nutrition for PCOS/PCOD, hormonal imbalances, and women’s health.</p>
+                        <a href="pcos-hormonal" class="program-arrow-btn" aria-label="Explore Women's Hormonal Wellness Programme">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
 
                 <div class="program-card program-warm">
-                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=80" alt="6-Month Holistic Care" class="program-img">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=300&q=80" alt="Diabetes & Metabolic Care" class="program-img">
                     <div class="program-body">
-                        <h3>6-Month<br>Holistic Care</h3>
-                        <p>Long-term support for sustainable, lasting results.</p>
-                        <a href="plans" class="program-arrow-btn" aria-label="Explore 6-Month Holistic Care">
+                        <h3>Diabetes &amp;<br>Metabolic Care</h3>
+                        <p>Specialised dietary guidance for blood sugar regulation and metabolic health.</p>
+                        <a href="diabetes-nutrition" class="program-arrow-btn" aria-label="Explore Diabetes & Metabolic Care">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
                     </div>
                 </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 32px;">
+                <a href="plans" class="btn-primary-pill">
+                    <span>View All Programmes</span>
+                    <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
+                </a>
             </div>
         </div>
     </section>
@@ -356,6 +363,58 @@
                         </div>
                     </div>
                 </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/gurl.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                    </div>
+                    <div class="transformation-body">
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>69 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>63 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/2.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                    </div>
+                    <div class="transformation-body">
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>52.3 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>47.1 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/3.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                    </div>
+                    <div class="transformation-body">
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>97.2 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>85.5 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="transformation-card">
+                    <div class="transformation-img-wrap">
+                        <img src="images/4.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                    </div>
+                    <div class="transformation-body">
+                        <div class="weight-stats">
+                            <div class="weight-pill weight-before">Before <strong>70.1 KG</strong></div>
+                            <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                            <div class="weight-pill weight-after">After <strong>63.2 KG</strong></div>
+                        </div>
+                    </div>
+                </div>
                     </div>
                 </div>
 
@@ -412,6 +471,14 @@
                             </div>
                         </div>
 
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                                <p class="testimonial-text">"Taking my diet from you for the last 2 months has been the best decision—the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective!"</p>
+                                <div class="testimonial-author"><strong>Raman</strong><span>Canada</span></div>
+                            </div>
+                        </div>
+
                         <!-- Duplicate for seamless loop -->
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
@@ -442,6 +509,14 @@
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                                 <p class="testimonial-text">"I’m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
                                 <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-card" aria-hidden="true">
+                            <div class="testimonial-content">
+                                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                                <p class="testimonial-text">"Taking my diet from you for the last 2 months has been the best decision—the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective!"</p>
+                                <div class="testimonial-author"><strong>Raman</strong><span>Canada</span></div>
                             </div>
                         </div>
                     </div>

@@ -37,7 +37,7 @@
             <div class="wm-hero-footer">
                 <h2 class="wm-hero-subtitle">It's about feeling energized.</h2>
                 <p class="wm-hero-desc">Targeted, nutrient-dense nutrition to support thyroid function, metabolism, hair health, and daily vitality.</p>
-                <a href="contact" class="btn-primary-pill">
+                <a href="contact?goal=thyroid" class="btn-primary-pill">
                     <span>Begin Your Journey</span>
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
@@ -109,7 +109,7 @@
                     </div>
                     <h3 id="wmTabTitle">Lose stubborn thyroid weight.</h3>
                     <p id="wmTabDesc">Support a sluggish metabolism gently with balanced protein, selenium, and zinc-rich foods.</p>
-                    <a href="contact" class="btn-primary-pill">
+                    <a href="contact?goal=thyroid" class="btn-primary-pill">
                         <span>This Is for Me</span>
                         <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                     </a>

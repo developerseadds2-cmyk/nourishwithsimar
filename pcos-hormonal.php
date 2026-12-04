@@ -37,7 +37,7 @@
             <div class="wm-hero-footer">
                 <h2 class="wm-hero-subtitle">It's about restoring balance.</h2>
                 <p class="wm-hero-desc">Science-led, hormone-friendly nutrition to support regular cycles, insulin sensitivity, clear skin, and lasting energy.</p>
-                <a href="contact" class="btn-primary-pill">
+                <a href="contact?goal=pcos" class="btn-primary-pill">
                     <span>Begin Your Journey</span>
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
@@ -130,6 +130,58 @@
                                 </div>
                             </div>
                         </div>
+
+                        <div class="transformation-card">
+                            <div class="transformation-img-wrap">
+                                <img src="images/gurl.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                            </div>
+                            <div class="transformation-body">
+                                <div class="weight-stats">
+                                    <div class="weight-pill weight-before">Before <strong>69 KG</strong></div>
+                                    <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                                    <div class="weight-pill weight-after">After <strong>63 KG</strong></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="transformation-card">
+                            <div class="transformation-img-wrap">
+                                <img src="images/2.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                            </div>
+                            <div class="transformation-body">
+                                <div class="weight-stats">
+                                    <div class="weight-pill weight-before">Before <strong>52.3 KG</strong></div>
+                                    <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                                    <div class="weight-pill weight-after">After <strong>47.1 KG</strong></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="transformation-card">
+                            <div class="transformation-img-wrap">
+                                <img src="images/3.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                            </div>
+                            <div class="transformation-body">
+                                <div class="weight-stats">
+                                    <div class="weight-pill weight-before">Before <strong>97.2 KG</strong></div>
+                                    <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                                    <div class="weight-pill weight-after">After <strong>85.5 KG</strong></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="transformation-card">
+                            <div class="transformation-img-wrap">
+                                <img src="images/4.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                            </div>
+                            <div class="transformation-body">
+                                <div class="weight-stats">
+                                    <div class="weight-pill weight-before">Before <strong>70.1 KG</strong></div>
+                                    <i class="fa-solid fa-arrow-right weight-arrow" aria-hidden="true"></i>
+                                    <div class="weight-pill weight-after">After <strong>63.2 KG</strong></div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -204,7 +256,7 @@
                     </div>
                     <h3 id="wmTabTitle">Support regular, natural cycles.</h3>
                     <p id="wmTabDesc">Target insulin resistance and inflammation with hormone-friendly meals tailored to your cycle.</p>
-                    <a href="contact" class="btn-primary-pill">
+                    <a href="contact?goal=pcos" class="btn-primary-pill">
                         <span>This Is for Me</span>
                         <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                     </a>
