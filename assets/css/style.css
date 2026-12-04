@@ -1749,6 +1749,10 @@ body {
     gap: 24px;
 }
 
+.about-2col-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .service-detail-card {
     background-color: var(--white);
     border: 1px solid var(--border-light);
@@ -1886,6 +1890,7 @@ body {
 
 @media (max-width: 860px) {
     .services-detail-grid,
+    .about-2col-grid,
     .contact-page-grid,
     .form-row {
         grid-template-columns: 1fr;
@@ -2679,14 +2684,50 @@ body {
         grid-template-columns: 1fr;
     }
 
+    .wm-approach-left {
+        text-align: center;
+    }
+
+    .wm-leaf-divider {
+        justify-content: center;
+    }
+
+    .wm-approach-mid,
+    .wm-approach-right {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid var(--border-light);
+        padding-top: 18px;
+        text-align: center;
+    }
+
     .wm-plate-diagram {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
     }
 
     .wm-plate-center {
-        grid-column: 1;
+        grid-column: 1 / -1;
         grid-row: auto;
-        margin: 0 auto;
+        order: -1;
+        width: 210px;
+        margin: 0 auto 8px;
+    }
+
+    .wm-callout-tl,
+    .wm-callout-bl,
+    .wm-callout-tr,
+    .wm-callout-br {
+        text-align: center;
+        padding: 12px 10px;
+        background-color: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 12px;
+    }
+
+    .wm-callout::before,
+    .wm-callout::after {
+        display: none;
     }
 
     .wm-cta-banner {

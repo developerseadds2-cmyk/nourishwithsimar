@@ -57,7 +57,7 @@
 
     <section class="inner-section" style="background-color: var(--bg-sage-soft);">
         <div class="container">
-            <div class="services-detail-grid" style="grid-template-columns: repeat(2, 1fr);">
+            <div class="services-detail-grid about-2col-grid">
                 <div class="service-detail-card">
                     <div class="focus-icon"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i></div>
                     <h3>Areas of Expertise</h3>
