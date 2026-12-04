@@ -143,7 +143,7 @@
                 <p class="section-eyebrow">ABOUT ME</p>
                 <h2 class="section-title">Meet Dietitian <span>Simarpreet</span></h2>
                 <p class="section-text">
-                    Science-led Nutrition. Personalised Care. Healthier Living. I am a Clinical Dietitian and Certified Diabetes Educator (M.Sc. Food &amp; Nutrition, PAU — 2nd Position) with clinical experience at DMC, Deep Hospital, and GTB Hospital, Ludhiana.
+                    Science-led Nutrition. Personalised Care. Healthier Living. I am a Clinical Dietitian and Certified Diabetes Educator from PAU, securing Second Position in B.Sc./M.Sc., with clinical experience at DMC, Deep Hospital, and GTB Hospital, Ludhiana.
                 </p>
                 <ul class="about-checklist">
                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Clinical Dietitian &amp; Certified Diabetes Educator</li>
@@ -159,7 +159,7 @@
             <div class="about-stats-card">
                 <div class="stats-leaf"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
                 <div class="stat-row">
-                    <span class="stat-number">2nd Rank</span>
+                    <span class="stat-number">Second Position</span>
                     <span class="stat-label">B.Sc. &amp; M.Sc. PAU</span>
                 </div>
                 <div class="stat-row">
