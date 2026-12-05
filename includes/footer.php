@@ -39,6 +39,7 @@
         <div class="footer-bottom">
             <div class="container footer-bottom-inner">
                 <p class="copyright">&copy; <?php echo date('Y'); ?> Nourish with Simar. All rights reserved.</p>
+                <p class="footer-credit">Designed and developed by <a href="https://punjabit.co/" target="_blank" rel="noopener noreferrer">Punjab IT</a></p>
             </div>
         </div>
     </footer>

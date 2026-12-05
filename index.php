@@ -130,45 +130,73 @@
     </section>
 
     <!-- About Me / Meet Your Dietitian -->
-    <section class="about-section" id="about">
-        <img src="images/Realistic%20Green%20Leaf%20Branch%20Illustration.png" alt="" class="home-leaf home-leaf-left" aria-hidden="true">
-        <div class="container about-3col">
-            <div class="about-bowl-wrap">
-                <div class="about-bowl-bg">
-                    <img src="images/Vibrant%20Quinoa%20Buddha%20Bowl.png" alt="Vibrant Quinoa Buddha Bowl" class="about-bowl-img">
-                </div>
+    <section class="about-hero-section home-about-section" id="about">
+        <div class="container about-hero-grid">
+            <div class="about-avatar-col">
+                <svg class="about-organic-svg" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="homeAboutBlobGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#78A943"/>
+                            <stop offset="100%" stop-color="#B5D18C"/>
+                        </linearGradient>
+                    </defs>
+                    <path fill="url(#homeAboutBlobGrad)" d="M72,388 C28,324 38,228 96,158 C154,88 264,34 358,52 C448,69 478,158 456,246 C434,334 384,424 294,454 C204,484 116,452 72,388 Z"/>
+                </svg>
+                <span class="about-strokes" aria-hidden="true"></span>
+                <img
+                    src="images/Smiling%20Dietitian%20in%20White%20Lab%20Coat.png"
+                    alt="Dietitian Simarpreet - Clinical Dietitian and Certified Diabetes Educator"
+                    class="about-avatar-img"
+                >
             </div>
 
-            <div class="about-content">
-                <p class="section-eyebrow">ABOUT ME</p>
-                <h2 class="section-title">Meet Dietitian <span>Simarpreet</span></h2>
-                <p class="section-text">
-                    Science-led Nutrition. Personalised Care. Healthier Living. I am a Clinical Dietitian and Certified Diabetes Educator from PAU, securing Second Position in B.Sc./M.Sc., with clinical experience at DMC, Deep Hospital, and GTB Hospital, Ludhiana.
-                </p>
-                <ul class="about-checklist">
-                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Clinical Dietitian &amp; Certified Diabetes Educator</li>
-                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Global personalised nutrition care since 2023</li>
-                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Science-led, practical meal planning for sustainable results</li>
-                </ul>
-                <a href="about" class="btn-primary-pill">
-                    <span>Know More About Me</span>
-                    <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
-                </a>
-            </div>
+            <div class="about-intro-col">
+                <p class="about-eyebrow">EDUCATION &amp; CLINICAL EXPERIENCE</p>
+                <h2 class="about-main-heading">
+                    Meet Dietitian <span>Simarpreet</span>
+                </h2>
 
-            <div class="about-stats-card">
-                <div class="stats-leaf"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
-                <div class="stat-row">
-                    <span class="stat-number">Second Position</span>
-                    <span class="stat-label">B.Sc. &amp; M.Sc. PAU</span>
+                <div class="about-bio">
+                    <p>
+                        Hello! I'm Dietitian Simarpreet, a Clinical Dietitian and Certified Diabetes Educator. My academic journey began at <strong>Punjab Agricultural University (PAU)</strong>, where I completed my B.Sc. (Hons.) in Nutrition and Dietetics and M.Sc. in Food and Nutrition, securing Second Position in both programmes.
+                    </p>
                 </div>
-                <div class="stat-row">
-                    <span class="stat-number">CDE</span>
-                    <span class="stat-label">Certified Diabetes Educator</span>
+
+                <div class="about-achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
+                        <h3>Second Position</h3>
+                        <p>B.Sc. &amp; M.Sc. PAU</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></div>
+                        <h3>CDE</h3>
+                        <p>Certified Diabetes Educator</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fa-regular fa-hospital" aria-hidden="true"></i></div>
+                        <h3>Clinical Experience</h3>
+                        <p>DMC, Deep Hospital &amp; GTB Hospital</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fa-regular fa-calendar-days" aria-hidden="true"></i></div>
+                        <h3>Since 2023</h3>
+                        <p>Global Online Care</p>
+                    </div>
                 </div>
-                <div class="stat-row">
-                    <span class="stat-number">Since 2023</span>
-                    <span class="stat-label">Global Online Care</span>
+
+                <div class="about-cta-wrap">
+                    <a href="about" class="about-read-more-btn">
+                        <span>Read More</span>
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="contact" class="about-cta-btn">
+                        <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+                        <span>Book Your Consultation</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -244,8 +272,8 @@
                     <span class="program-badge">Most Popular</span>
                     <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=300&q=80" alt="Women's Hormonal Wellness Programme" class="program-img">
                     <div class="program-body">
-                        <h3>Women’s Hormonal<br>Wellness</h3>
-                        <p>Personalised nutrition for PCOS/PCOD, hormonal imbalances, and women’s health.</p>
+                        <h3>Women&#8217;s Hormonal<br>Wellness</h3>
+                        <p>Personalised nutrition for PCOS/PCOD, hormonal imbalances, and women&#8217;s health.</p>
                         <a href="pcos-hormonal" class="program-arrow-btn" aria-label="Explore Women's Hormonal Wellness Programme">
                             <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         </a>
@@ -450,7 +478,7 @@
                         <div class="testimonial-card">
                             <div class="testimonial-content">
                                 <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
-                                <p class="testimonial-text">"I’ve had a great experience with Dietitian Simarpreet! The simple, homemade diet plan fits my lifestyle and food preferences. Within weeks, I noticed improvements in my energy, digestion, and overall health."</p>
+                                <p class="testimonial-text">"I&#8217;ve had a great experience with Dietitian Simarpreet! The simple, homemade diet plan fits my lifestyle and food preferences. Within weeks, I noticed improvements in my energy, digestion, and overall health."</p>
                                 <div class="testimonial-author"><strong>Jasmine</strong><span>Canada</span></div>
                             </div>
                         </div>
@@ -458,7 +486,7 @@
                         <div class="testimonial-card">
                             <div class="testimonial-content">
                                 <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
-                                <p class="testimonial-text">"I am having such a great experience working with Simar! Her meal plans and recipes are simple, delicious, and easy to follow — I actually look forward to my meals now! What I appreciate most is how attentive and supportive she is. Thanks to her guidance, I’ve been able to lose weight in a healthy and sustainable way."</p>
+                                <p class="testimonial-text">"I am having such a great experience working with Simar! Her meal plans and recipes are simple, delicious, and easy to follow &#8212; I actually look forward to my meals now! What I appreciate most is how attentive and supportive she is. Thanks to her guidance, I&#8217;ve been able to lose weight in a healthy and sustainable way."</p>
                                 <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
                             </div>
                         </div>
@@ -466,7 +494,7 @@
                         <div class="testimonial-card">
                             <div class="testimonial-content">
                                 <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
-                                <p class="testimonial-text">"I’m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
+                                <p class="testimonial-text">"I&#8217;m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
                                 <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
                             </div>
                         </div>
@@ -474,7 +502,7 @@
                         <div class="testimonial-card">
                             <div class="testimonial-content">
                                 <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
-                                <p class="testimonial-text">"Taking my diet from you for the last 2 months has been the best decision—the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective!"</p>
+                                <p class="testimonial-text">"Taking my diet from you for the last 2 months has been the best decision&#8212;the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective!"</p>
                                 <div class="testimonial-author"><strong>Raman</strong><span>Canada</span></div>
                             </div>
                         </div>
@@ -491,7 +519,7 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"I’ve had a great experience with Dietitian Simarpreet! The simple, homemade diet plan fits my lifestyle and food preferences. Within weeks, I noticed improvements in my energy, digestion, and overall health."</p>
+                                <p class="testimonial-text">"I&#8217;ve had a great experience with Dietitian Simarpreet! The simple, homemade diet plan fits my lifestyle and food preferences. Within weeks, I noticed improvements in my energy, digestion, and overall health."</p>
                                 <div class="testimonial-author"><strong>Jasmine</strong><span>Canada</span></div>
                             </div>
                         </div>
@@ -499,7 +527,7 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"I am having such a great experience working with Simar! Her meal plans and recipes are simple, delicious, and easy to follow — I actually look forward to my meals now! What I appreciate most is how attentive and supportive she is. Thanks to her guidance, I’ve been able to lose weight in a healthy and sustainable way."</p>
+                                <p class="testimonial-text">"I am having such a great experience working with Simar! Her meal plans and recipes are simple, delicious, and easy to follow &#8212; I actually look forward to my meals now! What I appreciate most is how attentive and supportive she is. Thanks to her guidance, I&#8217;ve been able to lose weight in a healthy and sustainable way."</p>
                                 <div class="testimonial-author"><strong>Grishma</strong><span>Canada</span></div>
                             </div>
                         </div>
@@ -507,7 +535,7 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"I’m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
+                                <p class="testimonial-text">"I&#8217;m incredibly grateful to Simar for all her support and guidance throughout my journey of managing PCOS and achieving a 10 kg weight loss. Her friendly approach, flexible diet plans, and the fact that she is always just one call away made this journey so enjoyable!"</p>
                                 <div class="testimonial-author"><strong>Gagan</strong><span>Australia</span></div>
                             </div>
                         </div>
@@ -515,7 +543,7 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"Taking my diet from you for the last 2 months has been the best decision—the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective!"</p>
+                                <p class="testimonial-text">"Taking my diet from you for the last 2 months has been the best decision&#8212;the food is genuinely so tasty and never feels like a boring diet! I went from 75kg to 72kg, and my overall health has improved so much. Thank you for making healthy eating so delicious, easy, and effective!"</p>
                                 <div class="testimonial-author"><strong>Raman</strong><span>Canada</span></div>
                             </div>
                         </div>
@@ -544,7 +572,7 @@
                         <div class="testimonial-card">
                             <div class="testimonial-content">
                                 <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i></div>
-                                <p class="testimonial-text">"My weight loss journey has been going insanely good even from living in the US! Despite the time difference, Simar is amazing at replying. I’ve gotten so many compliments about my skin, weight loss, and energy, and the recipes are delicious!"</p>
+                                <p class="testimonial-text">"My weight loss journey has been going insanely good even from living in the US! Despite the time difference, Simar is amazing at replying. I&#8217;ve gotten so many compliments about my skin, weight loss, and energy, and the recipes are delicious!"</p>
                                 <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
                             </div>
                         </div>
@@ -577,7 +605,7 @@
                         <div class="testimonial-card" aria-hidden="true">
                             <div class="testimonial-content">
                                 <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                                <p class="testimonial-text">"My weight loss journey has been going insanely good even from living in the US! Despite the time difference, Simar is amazing at replying. I’ve gotten so many compliments about my skin, weight loss, and energy, and the recipes are delicious!"</p>
+                                <p class="testimonial-text">"My weight loss journey has been going insanely good even from living in the US! Despite the time difference, Simar is amazing at replying. I&#8217;ve gotten so many compliments about my skin, weight loss, and energy, and the recipes are delicious!"</p>
                                 <div class="testimonial-author"><strong>Dhruvi</strong><span>USA</span></div>
                             </div>
                         </div>

@@ -419,4 +419,51 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+    // Gallery lightbox
+    const galleryLightbox = document.getElementById('galleryLightbox');
+    const galleryLightboxImage = document.getElementById('galleryLightboxImage');
+    const galleryLightboxClose = document.getElementById('galleryLightboxClose');
+    const galleryLightboxPrev = document.getElementById('galleryLightboxPrev');
+    const galleryLightboxNext = document.getElementById('galleryLightboxNext');
+    const galleryLightboxCounter = document.getElementById('galleryLightboxCounter');
+    const galleryImages = document.querySelectorAll('.gallery-card img');
+
+    if (galleryLightbox && galleryLightboxImage && galleryLightboxClose && galleryLightboxPrev && galleryLightboxNext && galleryImages.length) {
+        let galleryIndex = 0;
+
+        const showGalleryImage = (index) => {
+            galleryIndex = (index + galleryImages.length) % galleryImages.length;
+            const image = galleryImages[galleryIndex];
+            galleryLightboxImage.src = image.src;
+            galleryLightboxImage.alt = image.alt;
+            galleryLightboxCounter.textContent = `${galleryIndex + 1} / ${galleryImages.length}`;
+        };
+
+        const closeGalleryLightbox = () => {
+            galleryLightbox.hidden = true;
+            galleryLightboxImage.removeAttribute('src');
+            document.body.classList.remove('menu-open');
+        };
+
+        galleryImages.forEach((image, index) => {
+            image.addEventListener('click', () => {
+                showGalleryImage(index);
+                galleryLightbox.hidden = false;
+            });
+        });
+
+        galleryLightboxPrev.addEventListener('click', () => showGalleryImage(galleryIndex - 1));
+        galleryLightboxNext.addEventListener('click', () => showGalleryImage(galleryIndex + 1));
+        galleryLightboxClose.addEventListener('click', closeGalleryLightbox);
+        galleryLightbox.addEventListener('click', (event) => {
+            if (event.target === galleryLightbox) closeGalleryLightbox();
+        });
+        document.addEventListener('keydown', (event) => {
+            if (galleryLightbox.hidden) return;
+            if (event.key === 'Escape') closeGalleryLightbox();
+            if (event.key === 'ArrowLeft') showGalleryImage(galleryIndex - 1);
+            if (event.key === 'ArrowRight') showGalleryImage(galleryIndex + 1);
+        });
+    }
 });
