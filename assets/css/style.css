@@ -15,7 +15,9 @@
     --shadow-md: 0 10px 28px rgba(36, 66, 47, 0.12);
     --transition: 0.25s ease;
 }
-
+.about-cta-wrap{
+    margin-bottom: 18px;
+}
 *,
 *::before,
 *::after {
@@ -1381,6 +1383,15 @@ body {
     color: #96B884;
 }
 
+.footer-contact-col a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-contact-col a:hover {
+    text-decoration: underline;
+}
+
 .footer-social-col {
     display: flex;
     gap: 12px;
@@ -1974,6 +1985,15 @@ body {
 .contact-detail-list i {
     width: 24px;
     color: var(--green-deep);
+}
+
+.contact-detail-list a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact-detail-list a:hover {
+    text-decoration: underline;
 }
 
 .contact-form-card {
