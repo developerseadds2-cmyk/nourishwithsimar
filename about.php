@@ -29,7 +29,7 @@
                 </svg>
                 <span class="about-strokes" aria-hidden="true"></span>
                 <img
-                    src="images/Smiling%20Dietitian%20in%20White%20Lab%20Coat.png"
+                    src="images/simarpreet_passport_transparent.png"
                     alt="Dietitian Simarpreet - Clinical Dietitian and Certified Diabetes Educator"
                     class="about-avatar-img"
                 >

@@ -24,7 +24,7 @@
             </div>
 
             <div class="footer-contact-col">
-                <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@nourishwithsimar.com</p>
+                <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> <a href="mailto:dt.simarpreetkaur@gmail.com">dt.simarpreetkaur@gmail.com</a></p>
                 <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 88375 39872</p>
                 <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ludhiana, Punjab &bull; Online Consultations (Worldwide)</p>
             </div>

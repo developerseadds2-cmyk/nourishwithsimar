@@ -24,7 +24,7 @@
 
                 <div class="hero-visual-mobile">
                     <img
-                        src="images/Warm%20Nutritionist%20Desk%20Portrait.png"
+                        src="images/Thoughtful%20Nutrition%20Consultant%20at%20Desk.png"
                         alt="Dietitian Simar - Nutrition & Wellness Consultant"
                         class="hero-portrait-img"
                     >
@@ -69,9 +69,9 @@
             <!-- Right Visual -->
             <div class="hero-visual">
                 <picture>
-                    <source media="(max-width: 860px)" srcset="images/Warm%20Nutritionist%20Desk%20Portrait.png">
+                    <source media="(max-width: 860px)" srcset="images/Thoughtful%20Nutrition%20Consultant%20at%20Desk.png">
                     <img
-                        src="images/Wellness%20Dietitian%20at%20a%20Bright%20Desk.png"
+                        src="images/Woman%20in%20White%20Coat%20at%20Warm%20Office%20Desk.png"
                         alt="Dietitian Simar - Nutrition & Wellness Consultant"
                         class="hero-portrait-img"
                     >
@@ -144,7 +144,7 @@
                 </svg>
                 <span class="about-strokes" aria-hidden="true"></span>
                 <img
-                    src="images/Smiling%20Dietitian%20in%20White%20Lab%20Coat.png"
+                    src="images/simarpreet_passport_transparent.png"
                     alt="Dietitian Simarpreet - Clinical Dietitian and Certified Diabetes Educator"
                     class="about-avatar-img"
                 >

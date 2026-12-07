@@ -3284,7 +3284,7 @@ body {
 .about-hero-section {
     position: relative;
     background-color: var(--bg-cream);
-    padding: 56px 0 64px;
+    padding: 56px 0 0;
     overflow: hidden;
 }
 
@@ -3363,8 +3363,6 @@ body {
     object-fit: contain;
     object-position: center bottom;
     display: block;
-    transform: scale(1.35);
-    transform-origin: center bottom;
     filter: drop-shadow(0 16px 28px rgba(7, 63, 38, 0.2));
 }
 
@@ -3542,8 +3540,11 @@ body {
     }
 
     .about-avatar-img {
-        height: 370px;
-        max-height: 370px;
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 340px;
+        margin: 0 auto;
         transform: none;
     }
 
@@ -3568,8 +3569,11 @@ body {
     }
 
     .home-about-section .about-avatar-img {
-        height: 370px;
-        max-height: 370px;
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 340px;
+        margin: 0 auto;
         transform: none;
     }
 

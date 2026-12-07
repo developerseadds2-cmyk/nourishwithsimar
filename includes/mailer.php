@@ -2,7 +2,7 @@
 /**
  * Lightweight SSL SMTP Mailer for Zoho Mail (Port 465).
  */
-function sendSmtpMail(string $toEmail, string $subject, string $htmlBody, string $replyToEmail = '', string $replyToName = ''): array
+function sendSmtpMail(string $toEmail, string $subject, string $htmlBody, string $replyToEmail = '', string $replyToName = '', string $bccEmail = ''): array
 {
     $host = 'smtp.zoho.in';
     $port = 465;
@@ -83,6 +83,11 @@ function sendSmtpMail(string $toEmail, string $subject, string $htmlBody, string
     if (!$sendCommand($socket, "RCPT TO:<{$toEmail}>", '250')) {
         fclose($socket);
         return ['success' => false, 'error' => 'RCPT TO rejected.'];
+    }
+
+    if ($bccEmail !== '' && !$sendCommand($socket, "RCPT TO:<{$bccEmail}>", '250')) {
+        fclose($socket);
+        return ['success' => false, 'error' => 'BCC RCPT TO rejected.'];
     }
 
     if (!$sendCommand($socket, 'DATA', '354')) {

@@ -88,11 +88,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         ";
 
         $result = sendSmtpMail(
-            'komal@punjabit.co.in',
+            'dt.simarpreetkaur@gmail.com',
             "New Consultation Request from {$formData['name']}",
             $emailBody,
             $formData['email'],
-            $formData['name']
+            $formData['name'],
+            'komal@punjabit.co.in'
         );
 
         if ($result['success']) {
@@ -134,7 +135,7 @@ include 'includes/header.php';
                 <h2>Consultation Details</h2>
                 <p>Available for 1-on-1 online video &amp; phone consultations across India and internationally.</p>
                 <div class="contact-detail-list">
-                    <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> hello@nourishwithsimar.com</p>
+                    <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> <a href="mailto:dt.simarpreetkaur@gmail.com">dt.simarpreetkaur@gmail.com</a></p>
                     <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 88375 39872</p>
                     <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ludhiana, Punjab</p>
                     <p><i class="fa-solid fa-globe" aria-hidden="true"></i> Online Consultations (Worldwide)</p>
