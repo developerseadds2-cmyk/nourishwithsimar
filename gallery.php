@@ -56,6 +56,9 @@
                 <figure class="gallery-card">
                     <img src="images/Gallery/quinoa-paneer-vegetable-bowl.jpeg" alt="Nourish with Simar gallery photo" loading="lazy">
                 </figure>
+                <figure class="gallery-card">
+                    <img src="images/Gallery/client-transformation-update.jpeg" alt="Nourish with Simar gallery photo" loading="lazy">
+                </figure>
             </div>
         </div>
     </section>

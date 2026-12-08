@@ -57,7 +57,7 @@
                 <div class="about-achievements-grid">
                     <div class="achievement-card">
                         <div class="achievement-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
-                        <h3>Second Position</h3>
+                        <h3>Merit Certificates &amp; Scholarship Holder</h3>
                         <p>B.Sc. &amp; M.Sc. PAU</p>
                     </div>
 

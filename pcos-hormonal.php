@@ -91,7 +91,7 @@
 
                         <div class="transformation-card">
                             <div class="transformation-img-wrap">
-                                <img src="images/Transformations/SURBHI.png" alt="Surbhi Transformation - Canada" class="transformation-img">
+                                <img src="images/Transformations/81.6%20KG.jpg" alt="Surbhi Transformation - Canada" class="transformation-img">
                             </div>
                             <div class="transformation-body">
                                 <h3>Surbhi <span>Canada</span></h3>
@@ -133,7 +133,7 @@
 
                         <div class="transformation-card">
                             <div class="transformation-img-wrap">
-                                <img src="images/gurl.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                                <img src="images/Transformations/69.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
                             </div>
                             <div class="transformation-body">
                                 <div class="weight-stats">
@@ -159,7 +159,7 @@
 
                         <div class="transformation-card">
                             <div class="transformation-img-wrap">
-                                <img src="images/3.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                                <img src="images/Transformations/97.2.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
                             </div>
                             <div class="transformation-body">
                                 <div class="weight-stats">
@@ -172,7 +172,7 @@
 
                         <div class="transformation-card">
                             <div class="transformation-img-wrap">
-                                <img src="images/4.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                                <img src="images/Transformations/70.1%20KG.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
                             </div>
                             <div class="transformation-body">
                                 <div class="weight-stats">

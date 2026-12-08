@@ -24,7 +24,7 @@
 
                 <div class="hero-visual-mobile">
                     <img
-                        src="images/Thoughtful%20Nutrition%20Consultant%20at%20Desk.png"
+                        src="images/Warm%20Nutritionist%20Desk%20Portrait.png"
                         alt="Dietitian Simar - Nutrition & Wellness Consultant"
                         class="hero-portrait-img"
                     >
@@ -69,9 +69,9 @@
             <!-- Right Visual -->
             <div class="hero-visual">
                 <picture>
-                    <source media="(max-width: 860px)" srcset="images/Thoughtful%20Nutrition%20Consultant%20at%20Desk.png">
+                    <source media="(max-width: 860px)" srcset="images/Warm%20Nutritionist%20Desk%20Portrait.png">
                     <img
-                        src="images/Woman%20in%20White%20Coat%20at%20Warm%20Office%20Desk.png"
+                        src="images/Wellness%20Dietitian%20at%20a%20Bright%20Desk.png"
                         alt="Dietitian Simar - Nutrition & Wellness Consultant"
                         class="hero-portrait-img"
                     >
@@ -165,7 +165,7 @@
                 <div class="about-achievements-grid">
                     <div class="achievement-card">
                         <div class="achievement-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
-                        <h3>Second Position</h3>
+                        <h3>Merit Certificates &amp; Scholarship Holder</h3>
                         <p>B.Sc. &amp; M.Sc. PAU</p>
                     </div>
 
@@ -349,7 +349,7 @@
 
                 <div class="transformation-card">
                     <div class="transformation-img-wrap">
-                        <img src="images/Transformations/SURBHI.png" alt="Surbhi Transformation - Canada" class="transformation-img">
+                        <img src="images/Transformations/81.6%20KG.jpg" alt="Surbhi Transformation - Canada" class="transformation-img">
                         <span class="transformation-tag">Thyroid Weight Loss</span>
                     </div>
                     <div class="transformation-body">
@@ -394,7 +394,7 @@
 
                 <div class="transformation-card">
                     <div class="transformation-img-wrap">
-                        <img src="images/gurl.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                        <img src="images/Transformations/69.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
                     </div>
                     <div class="transformation-body">
                         <div class="weight-stats">
@@ -420,7 +420,7 @@
 
                 <div class="transformation-card">
                     <div class="transformation-img-wrap">
-                        <img src="images/3.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                        <img src="images/Transformations/97.2.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
                     </div>
                     <div class="transformation-body">
                         <div class="weight-stats">
@@ -433,7 +433,7 @@
 
                 <div class="transformation-card">
                     <div class="transformation-img-wrap">
-                        <img src="images/4.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
+                        <img src="images/Transformations/70.1%20KG.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
                     </div>
                     <div class="transformation-body">
                         <div class="weight-stats">
