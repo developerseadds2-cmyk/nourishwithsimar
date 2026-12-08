@@ -2929,7 +2929,7 @@ body {
 /* =========================================
    Responsive Breakpoints
 ========================================= */
-@media (max-width: 1024px) {
+@media (max-width: 1120px) {
     .nav-list {
         gap: 20px;
     }
@@ -3532,7 +3532,7 @@ body {
     font-weight: 600;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1120px) {
     .about-hero-grid {
         gap: 32px;
     }
@@ -3542,11 +3542,20 @@ body {
     }
 
     .about-organic-svg {
-        width: 400px;
-        height: 400px;
+        width: 300px;
+        height: 300px;
+        max-width: 100%;
         top: 50%;
         bottom: auto;
         transform: translate(-50%, -50%);
+    }
+
+    .about-achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-intro-col {
+        padding-bottom: 40px;
     }
 }
 
