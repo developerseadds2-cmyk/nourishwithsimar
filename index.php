@@ -158,14 +158,15 @@
 
                 <div class="about-bio">
                     <p>
-                        Hello! I'm Dietitian Simarpreet, a Clinical Dietitian and Certified Diabetes Educator. My academic journey began at <strong>Punjab Agricultural University (PAU)</strong>, where I completed my B.Sc. (Hons.) in Nutrition and Dietetics and M.Sc. in Food and Nutrition, securing Second Position in both programmes.
+                        Hello! I'm Dietitian Simarpreet, a Clinical Dietitian and Certified Diabetes Educator. My academic journey began at <strong>Punjab Agricultural University (PAU)</strong>, where I completed my B.Sc. (Hons.) in Nutrition and Dietetics and M.Sc. in Food and Nutrition, securing Merit Certificates & Scholarship Holder
+ in both programmes.
                     </p>
                 </div>
 
                 <div class="about-achievements-grid">
                     <div class="achievement-card">
                         <div class="achievement-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></div>
-                        <h3>Merit Certificates &amp; Scholarship Holder</h3>
+                        <h3>Rank Holder</h3>
                         <p>B.Sc. &amp; M.Sc. PAU</p>
                     </div>
 
