@@ -18,13 +18,13 @@
                     <span class="hero-title-accent">Transform Your Lifestyle.</span>
                 </h1>
 
-                <p class="hero-description">
+                <p class="hero-descriptioon">
                     Evidence-based, personalized nutrition guidance for lasting health, better energy and overall well-being.
                 </p>
 
                 <div class="hero-visual-mobile">
                     <img
-                        src="images/Warm%20Nutritionist%20Desk%20Portrait.png"
+                        src="images/phone19-12.jpeg"
                         alt="Dietitian Simar - Nutrition & Wellness Consultant"
                         class="hero-portrait-img"
                     >
@@ -69,9 +69,9 @@
             <!-- Right Visual -->
             <div class="hero-visual">
                 <picture>
-                    <source media="(max-width: 860px)" srcset="images/Warm%20Nutritionist%20Desk%20Portrait.png">
+                    <source media="(max-width: 860px)" srcset="images/phone19-12.jpeg">
                     <img
-                        src="images/Wellness%20Dietitian%20at%20a%20Bright%20Desk.png"
+                        src="images/portrait_curved_transparent.png"
                         alt="Dietitian Simar - Nutrition & Wellness Consultant"
                         class="hero-portrait-img"
                     >
@@ -395,7 +395,7 @@
 
                 <div class="transformation-card">
                     <div class="transformation-img-wrap">
-                        <img src="images/Transformations/69.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
+                        <img src="images/gurl.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
                     </div>
                     <div class="transformation-body">
                         <div class="weight-stats">

@@ -133,7 +133,7 @@
 
                         <div class="transformation-card">
                             <div class="transformation-img-wrap">
-                                <img src="images/Transformations/69.jpg" alt="Client Weight Loss Transformation" class="transformation-img">
+                                <img src="images/gurl.jpeg" alt="Client Weight Loss Transformation" class="transformation-img">
                             </div>
                             <div class="transformation-body">
                                 <div class="weight-stats">

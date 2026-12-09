@@ -167,59 +167,87 @@ document.addEventListener('DOMContentLoaded', () => {
     const transNext = document.getElementById('transNext');
 
     if (transTrack && transPrev && transNext) {
-        const cards = transTrack.querySelectorAll('.transformation-card');
-        let currentIndex = 0;
+        let isTransitioning = false;
+        let transitionFallback = null;
+        let direction = 0; // 1 = next, -1 = prev
 
-        const getCardsPerView = () => {
-            if (window.innerWidth <= 680) return 1;
-            if (window.innerWidth <= 860) return 2;
-            return 3;
+        const getStepWidth = () => {
+            const firstCard = transTrack.firstElementChild;
+            if (!firstCard) return 0;
+            return firstCard.getBoundingClientRect().width + 24;
         };
 
-        const updateSlider = () => {
-            if (window.innerWidth <= 680) {
-                transTrack.style.transform = '';
-                return;
+        const finishNext = () => {
+            transTrack.style.transition = 'none';
+            transTrack.appendChild(transTrack.firstElementChild);
+            transTrack.style.transform = 'translateX(0px)';
+            isTransitioning = false;
+            direction = 0;
+        };
+
+        const finishPrev = () => {
+            isTransitioning = false;
+            direction = 0;
+        };
+
+        const slideNext = () => {
+            if (window.innerWidth <= 680 || isTransitioning) return;
+            if (transTrack.style.transition === 'none') {
+                void transTrack.offsetHeight;
+                transTrack.style.transition = '';
             }
-            const perView = getCardsPerView();
-            const maxIndex = Math.max(0, cards.length - perView);
-            if (currentIndex > maxIndex) currentIndex = maxIndex;
-
-            const cardWidth = cards[0].getBoundingClientRect().width;
-            const gap = 24;
-            transTrack.style.transform = `translateX(-${currentIndex * (cardWidth + gap)}px)`;
-
-            transPrev.disabled = currentIndex === 0;
-            transNext.disabled = currentIndex >= maxIndex;
+            isTransitioning = true;
+            direction = 1;
+            clearTimeout(transitionFallback);
+            transTrack.style.transform = `translateX(-${getStepWidth()}px)`;
+            transitionFallback = setTimeout(() => {
+                if (direction === 1) finishNext();
+            }, 520);
         };
+
+        const slidePrev = () => {
+            if (window.innerWidth <= 680 || isTransitioning) return;
+            isTransitioning = true;
+            direction = -1;
+            clearTimeout(transitionFallback);
+            transTrack.style.transition = 'none';
+            transTrack.insertBefore(transTrack.lastElementChild, transTrack.firstElementChild);
+            transTrack.style.transform = `translateX(-${getStepWidth()}px)`;
+            void transTrack.offsetHeight;
+            transTrack.style.transition = '';
+            transTrack.style.transform = 'translateX(0px)';
+            transitionFallback = setTimeout(() => {
+                if (direction === -1) finishPrev();
+            }, 520);
+        };
+
+        transTrack.addEventListener('transitionend', (e) => {
+            if (e.target !== transTrack || e.propertyName !== 'transform') return;
+            clearTimeout(transitionFallback);
+            if (direction === 1) {
+                finishNext();
+            } else if (direction === -1) {
+                finishPrev();
+            }
+        });
 
         let transAutoTimer = null;
 
         const startTransAutoPlay = () => {
             clearInterval(transAutoTimer);
             transAutoTimer = setInterval(() => {
-                if (window.innerWidth <= 680) return;
-                const maxIndex = Math.max(0, cards.length - getCardsPerView());
-                currentIndex = currentIndex < maxIndex ? currentIndex + 1 : 0;
-                updateSlider();
-            }, 3500);
+                slideNext();
+            }, 1000);
         };
 
         transPrev.addEventListener('click', () => {
-            if (currentIndex > 0) {
-                currentIndex -= 1;
-                updateSlider();
-                startTransAutoPlay();
-            }
+            slidePrev();
+            startTransAutoPlay();
         });
 
         transNext.addEventListener('click', () => {
-            const maxIndex = Math.max(0, cards.length - getCardsPerView());
-            if (currentIndex < maxIndex) {
-                currentIndex += 1;
-                updateSlider();
-                startTransAutoPlay();
-            }
+            slideNext();
+            startTransAutoPlay();
         });
 
         const sliderWrap = document.querySelector('.transformations-slider-wrap');
@@ -228,8 +256,17 @@ document.addEventListener('DOMContentLoaded', () => {
             sliderWrap.addEventListener('mouseleave', startTransAutoPlay);
         }
 
-        window.addEventListener('resize', updateSlider);
-        updateSlider();
+        window.addEventListener('resize', () => {
+            if (window.innerWidth <= 680) {
+                transTrack.style.transition = '';
+                transTrack.style.transform = '';
+                isTransitioning = false;
+                direction = 0;
+            }
+        });
+
+        transPrev.disabled = false;
+        transNext.disabled = false;
         startTransAutoPlay();
     }
 
