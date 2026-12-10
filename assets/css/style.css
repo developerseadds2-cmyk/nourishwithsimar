@@ -2110,6 +2110,23 @@ body {
     }
 }
 
+@media (max-width: 680px) {
+    .contact-form-card {
+        padding: 20px 16px;
+    }
+
+    .contact-form-card input,
+    .contact-form-card select,
+    .contact-form-card textarea {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .contact-detail-list p {
+        word-break: break-word;
+    }
+}
+
 /* =========================================
    Weight Management Service Page
 ========================================= */
