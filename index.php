@@ -77,6 +77,7 @@
                     >
                 </picture>
             </div>
+
         </div>
     </section>
 
@@ -126,6 +127,7 @@
                     <span class="focus-label">General<br>Wellness</span>
                 </a>
             </div>
+
         </div>
     </section>
 
@@ -200,6 +202,7 @@
                     </a>
                 </div>
             </div>
+
         </div>
     </section>
 
@@ -244,6 +247,7 @@
                     <p>Build lasting, healthy habits and see real results.</p>
                 </div>
             </div>
+
         </div>
     </section>
 
@@ -299,6 +303,7 @@
                     <i class="fa-solid fa-arrow-right cta-arrow" aria-hidden="true"></i>
                 </a>
             </div>
+
         </div>
     </section>
 
@@ -380,7 +385,7 @@
 
                 <div class="transformation-card">
                     <div class="transformation-img-wrap">
-                        <img src="images/Transformations/PRIYANKA.jpg" alt="Priyanka Transformation - Canada" class="transformation-img">
+                        <img src="images/Transformations/83.3%20KG.jpg" alt="Priyanka Transformation - Canada" class="transformation-img">
                         <span class="transformation-tag">Thyroid Weight Loss</span>
                     </div>
                     <div class="transformation-body">
@@ -451,6 +456,11 @@
                     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
                 </button>
             </div>
+
+            <div class="transformations-view-all">
+                <a href="transformations" class="btn-primary-pill">View All Transformations</a>
+            </div>
+
         </div>
     </section>
 
@@ -621,6 +631,10 @@
                     </div>
                 </div>
             </div>
+
+            <div class="transformations-view-all">
+                <a href="stories" class="btn-primary-pill">View All Stories</a>
+            </div>
         </div>
     </section>
 
@@ -640,6 +654,7 @@
                     <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                 </a>
             </div>
+
         </div>
     </section>
 </main>

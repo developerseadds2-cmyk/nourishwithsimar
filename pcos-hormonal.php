@@ -119,7 +119,7 @@
 
                         <div class="transformation-card">
                             <div class="transformation-img-wrap">
-                                <img src="images/Transformations/PRIYANKA.jpg" alt="Priyanka Transformation - Canada" class="transformation-img">
+                                <img src="images/Transformations/83.3%20KG.jpg" alt="Priyanka Transformation - Canada" class="transformation-img">
                             </div>
                             <div class="transformation-body">
                                 <h3>Priyanka <span>Canada</span></h3>

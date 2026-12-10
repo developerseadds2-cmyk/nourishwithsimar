@@ -191,7 +191,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         const slideNext = () => {
-            if (window.innerWidth <= 680 || isTransitioning) return;
+            if (isTransitioning) return;
             if (transTrack.style.transition === 'none') {
                 void transTrack.offsetHeight;
                 transTrack.style.transition = '';
@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         const slidePrev = () => {
-            if (window.innerWidth <= 680 || isTransitioning) return;
+            if (isTransitioning) return;
             isTransitioning = true;
             direction = -1;
             clearTimeout(transitionFallback);
