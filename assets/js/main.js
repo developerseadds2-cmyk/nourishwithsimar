@@ -464,7 +464,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const galleryLightboxPrev = document.getElementById('galleryLightboxPrev');
     const galleryLightboxNext = document.getElementById('galleryLightboxNext');
     const galleryLightboxCounter = document.getElementById('galleryLightboxCounter');
-    const galleryImages = document.querySelectorAll('.gallery-card img');
+    const galleryImages = document.querySelectorAll('.gallery-card img, .report-img-box img');
 
     if (galleryLightbox && galleryLightboxImage && galleryLightboxClose && galleryLightboxPrev && galleryLightboxNext && galleryImages.length) {
         let galleryIndex = 0;

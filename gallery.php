@@ -62,6 +62,43 @@
             </div>
         </div>
     </section>
+
+    <section class="inner-section reports-section" id="client-reports">
+        <div class="container">
+            <div class="section-header-center">
+                <p class="section-eyebrow">CLINICAL PROGRESS</p>
+                <h2 class="section-title">Client <span>Reports</span></h2>
+            </div>
+
+            <div class="reports-grid">
+                <div class="report-pair-card">
+                    <div class="report-pair-images">
+                        <div class="report-img-box">
+                            <span class="report-label report-label-before">Before Report</span>
+                            <img src="images/Gallery/Reports/report1.png" alt="Before Report 1" loading="lazy">
+                        </div>
+                        <div class="report-img-box">
+                            <span class="report-label report-label-after">After Report</span>
+                            <img src="images/Gallery/Reports/report1.1.png" alt="After Report 1" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="report-pair-card">
+                    <div class="report-pair-images">
+                        <div class="report-img-box">
+                            <span class="report-label report-label-before">Before Report</span>
+                            <img src="images/Gallery/Reports/report2.jpeg" alt="Before Report 2" loading="lazy">
+                        </div>
+                        <div class="report-img-box">
+                            <span class="report-label report-label-after">After Report</span>
+                            <img src="images/Gallery/Reports/report2.2.jpeg" alt="After Report 2" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 </main>
 
 <div class="gallery-lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Expanded gallery image" hidden>

@@ -9,31 +9,40 @@
 
             <div class="footer-nav-col">
                 <h4>Quick Links</h4>
-                <div class="footer-links-grid">
-                    <ul>
-                        <li><a href="./">Home</a></li>
-                        <li><a href="about">About</a></li>
-                        <li><a href="services">Services</a></li>
-                    </ul>
-                    <ul>
-                        <li><a href="plans">Programs</a></li>
-                        <li><a href="gallery">Gallery</a></li>
-                        <li><a href="contact">Contact</a></li>
-                    </ul>
-                </div>
+                <ul>
+                    <li><a href="./">Home</a></li>
+                    <li><a href="about">About</a></li>
+                    <li><a href="plans">Plans</a></li>
+                    <li><a href="gallery">Gallery</a></li>
+                    <li><a href="gallery#client-reports">Client Reports</a></li>
+                    <li><a href="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-nav-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="weight-management">Weight Management</a></li>
+                    <li><a href="pcos-hormonal">PCOS &amp; Hormonal Health</a></li>
+                    <li><a href="diabetes-nutrition">Diabetes Nutrition</a></li>
+                    <li><a href="thyroid-support">Thyroid Support</a></li>
+                    <li><a href="gut-health">Gut Health</a></li>
+                    <li><a href="womens-wellness">Women's Wellness</a></li>
+                </ul>
             </div>
 
             <div class="footer-contact-col">
+                <h4>Contact Us</h4>
                 <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> <a href="mailto:dt.simarpreetkaur@gmail.com">dt.simarpreetkaur@gmail.com</a></p>
                 <p><i class="fa-solid fa-phone" aria-hidden="true"></i> +91 88375 39872</p>
                 <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Ludhiana, Punjab &bull; Online Consultations (Worldwide)</p>
             </div>
 
-            <div class="footer-social-col">
+            <!-- <div class="footer-social-col">
                 <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
                 <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
                 <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
-            </div>
+            </div> -->
         </div>
 
         <div class="footer-bottom">
